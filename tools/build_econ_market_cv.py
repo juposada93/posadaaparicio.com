@@ -296,7 +296,7 @@ def dated_table(items: list[dict], styles, label_key: str, institution_key: str 
             first_line += f"<br/>{escape(details)}"
         right = Paragraph(first_line, styles["CVBodyTight"])
         rows.append([left, right])
-    table = Table(rows, colWidths=[1.22 * inch, 5.02 * inch], hAlign="LEFT")
+    table = Table(rows, colWidths=[1.35 * inch, 5.7 * inch], hAlign="LEFT")
     table.setStyle(
         TableStyle(
             [
@@ -491,7 +491,6 @@ def build_pdf(data: dict) -> None:
         Paragraph(f"- {escape(item)}", styles["CVBullet"])
         for item in data["work_in_progress"]
     )
-    story.append(CondPageBreak(1.45 * inch))
     story.append(KeepTogether(work_in_progress_block))
 
     grants_block = section_components("Grants and Awards", styles) + [

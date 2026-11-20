@@ -31,6 +31,7 @@ function escapeHtml(value = "") {
 function categoryLabel(category) {
   const labels = {
     published: "Published",
+    accepted: "Accepted",
     books: "Books and reports",
     working: "Working papers",
     wip: "Work in progress",
@@ -241,7 +242,7 @@ function staticVisual(item) {
 
 function paperCard(item, compact = false) {
   const title = escapeHtml(item.title);
-  const dateMarkup = item.category === "working"
+  const dateMarkup = ["working", "accepted"].includes(item.category)
     ? ""
     : `<span>${escapeHtml(item.version || item.year)}</span>`;
   const doiMarkup = item.doi
@@ -333,8 +334,8 @@ function researchItemList(items) {
         name: item.title,
         // Cap the roster in list context; the full author list lives in the
         // paper page's citation_author meta tags, which Scholar reads.
-        author: authorObjects(item).slice(0, 10),
-        ...(item.category === "working" ? {} : { datePublished: item.year }),
+        ...(item.omitAuthorMetadata ? {} : { author: authorObjects(item).slice(0, 10) }),
+        ...(["working", "accepted"].includes(item.category) ? {} : { datePublished: item.year }),
         isPartOf: item.venue,
         identifier: item.doi || undefined,
       },
@@ -358,7 +359,7 @@ function replaceResearchJsonLd(items) {
 function citationMeta(item) {
   // Scholar inclusion guidelines: only emit citation_* tags for items with a
   // public full text (DOI or link); skip work in progress entirely.
-  if (item.category === "wip" || item.privateDraft) return "";
+  if (item.category === "wip" || item.privateDraft || item.omitAuthorMetadata) return "";
   if (!item.doi && (!item.links || item.links.length === 0)) return "";
   const authors = item.authorsFull && item.authorsFull.length > 0 ? item.authorsFull : ["Juan P. Aparicio"];
   const pdfLink = (item.links || []).find((link) => /\.pdf(?:$|\?)/i.test(link.url));
@@ -368,7 +369,7 @@ function citationMeta(item) {
     `<meta name="citation_language" content="en">`,
     `<meta name="citation_abstract_html_url" content="${SITE_URL}${pagePath(item)}">`,
   ];
-  if (item.category !== "working") {
+  if (!["working", "accepted"].includes(item.category)) {
     lines.splice(1 + authors.length, 0, `<meta name="citation_publication_date" content="${escapeHtml(item.year)}">`);
   }
   if (item.category === "published" && item.venueJournal) {
@@ -395,8 +396,8 @@ function articleJsonLd(item) {
     name: item.title,
     headline: item.title,
     description: item.summary,
-    author: authorObjects(item).slice(0, 10),
-    ...(item.category === "working" ? {} : { datePublished: item.year }),
+    ...(item.omitAuthorMetadata ? {} : { author: authorObjects(item).slice(0, 10) }),
+    ...(["working", "accepted"].includes(item.category) ? {} : { datePublished: item.year }),
     isPartOf: item.venue,
     about: item.themes,
     keywords: [...(item.themes || []), ...(item.methods || [])],
@@ -437,7 +438,7 @@ function footer() {
 }
 
 function bibtex(item) {
-  if (item.category === "wip" || item.privateDraft) return "";
+  if (item.category === "wip" || item.privateDraft || item.omitAuthorMetadata) return "";
   const authors = item.authorsFull && item.authorsFull.length > 0 ? item.authorsFull : ["Juan P. Aparicio"];
   const authorField = authors.length > 10 ? `${authors.slice(0, 6).join(" and ")} and others` : authors.join(" and ");
   const keyYear = item.category === "working" ? "" : item.year;
@@ -447,6 +448,9 @@ function bibtex(item) {
   if (item.category === "published") {
     const journal = item.venue.split(",")[0];
     return `@article{${key},\n  title = {${item.title}},\n  author = {${authorField}},\n  journal = {${journal}},\n  year = {${item.year}}${doi}${url}\n}`;
+  }
+  if (item.category === "accepted") {
+    return `@unpublished{${key},\n  title = {${item.title}},\n  author = {${authorField}},\n  note = {${item.status}}${url}\n}`;
   }
   if (item.category === "books") {
     return `@book{${key},\n  title = {${item.title}},\n  author = {${authorField}},\n  publisher = {${item.venue}},\n  year = {${item.year}}${doi}${url}\n}`;
@@ -496,8 +500,8 @@ function paperPage(item) {
     : "";
   const badge = item.badge ? `<span class="paper-badge">${escapeHtml(item.badge)}</span>` : "";
   const titleClass = item.title.length > 82 ? ' class="long-title"' : "";
-  const eyebrowDate = item.category === "working" ? "" : ` | ${escapeHtml(item.version || item.year)}`;
-  const dateDetails = item.category === "working"
+  const eyebrowDate = ["working", "accepted"].includes(item.category) ? "" : ` | ${escapeHtml(item.version || item.year)}`;
+  const dateDetails = ["working", "accepted"].includes(item.category)
     ? ""
     : `<div><dt>Year</dt><dd>${escapeHtml(item.year)}</dd></div>
             ${item.version ? `<div><dt>Version</dt><dd>${escapeHtml(item.version)}</dd></div>` : ""}`;

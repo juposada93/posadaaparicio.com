@@ -36,25 +36,23 @@ window.JPA_RESEARCH = [
 },
 {
   "id": "ai-research-productivity",
-  "title": "Generative AI raises research productivity while expertise remains valuable",
+  "title": "Generative AI boosts productivity across the expertise ladder",
   "shortTitle": "AI and Research Productivity",
   "category": "working",
   "sortRank": 94.5,
-  "status": "Manuscript in preparation",
+  "status": "Submitted to PNAS",
   "year": "2026",
-  "authors": "With David Valenta, Derek Mikola, Ghina Abdul Baki, Bruno Barbarioli, Luna Fazio, Lenka Fiala, the AI Replication Games Author Group, and Abel Brodeur",
+  "authors": "With David Valenta, Derek Mikola, Lenka Fiala, Ghina Abdul Baki, Luna Fazio, Bruno Barbarioli, et al.",
   "authorsFull": [
     "Juan P. Aparicio",
     "David Valenta",
     "Derek Mikola",
-    "Ghina Abdul Baki",
-    "Bruno Barbarioli",
-    "Luna Fazio",
     "Lenka Fiala",
-    "the AI Replication Games Author Group",
-    "Abel Brodeur"
+    "Ghina Abdul Baki",
+    "Luna Fazio",
+    "Bruno Barbarioli"
   ],
-  "venue": "Manuscript in preparation",
+  "venue": "Working paper",
   "themes": [
     "Applied AI",
     "Research productivity",
@@ -65,8 +63,8 @@ window.JPA_RESEARCH = [
     "Expert evaluation",
     "Human-AI collaboration"
   ],
-  "summary": "Randomizes access to ChatGPT Plus for individual researchers completing coding, error detection, robustness analysis, and written evaluations.",
-  "insight": "The draft reports gains in research performance without consistent narrowing of expertise or disciplinary gaps.",
+  "summary": "Studies access to generative AI among 276 researchers who reproduced results, searched for errors, proposed robustness checks, and wrote referee reports.",
+  "insight": "AI assistance improved successful reproduction, discovery of verified errors, production of expert-approved robustness checks, and referee-report quality.",
   "visual": {
     "type": "network",
     "accent": "#345d78",
@@ -74,6 +72,51 @@ window.JPA_RESEARCH = [
     "metric": "Expertise"
   },
   "links": [],
+  "featured": false
+},
+{
+  "id": "multi-agent-reproducibility-auditing",
+  "title": "Multi-agent Reproducibility Auditing with Verifiable Evidence",
+  "shortTitle": "Multi-agent Reproducibility Auditing",
+  "category": "working",
+  "sortRank": 94,
+  "status": "SSRN preprint, 2026",
+  "year": "2026",
+  "authors": "Bruno Barbarioli, Juan Pablo Aparicio, Abel Brodeur, Ghina Abdul Baki, Luna Fazio, and David Valenta",
+  "authorsFull": [
+    "Bruno Barbarioli",
+    "Juan Pablo Aparicio",
+    "Abel Brodeur",
+    "Ghina Abdul Baki",
+    "Luna Fazio",
+    "David Valenta"
+  ],
+  "venue": "SSRN",
+  "doi": "https://doi.org/10.2139/ssrn.7651342",
+  "themes": [
+    "Reproducibility",
+    "Applied AI",
+    "Evidence verification"
+  ],
+  "methods": [
+    "Multi-agent auditing",
+    "Evidence traceability",
+    "Human verification"
+  ],
+  "summary": "Proposes a multi-agent reproducibility audit protocol linking findings to source evidence, documented decisions, and human-verifiable checks.",
+  "insight": "The protocol makes audit findings easier for a human reviewer to independently verify.",
+  "visual": {
+    "type": "codeAudit",
+    "accent": "#345d78",
+    "label": "Audit protocol",
+    "metric": "Evidence"
+  },
+  "links": [
+    {
+      "label": "SSRN preprint",
+      "url": "https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7651342"
+    }
+  ],
   "featured": false
 },
   {
@@ -134,7 +177,7 @@ window.JPA_RESEARCH = [
     category: "working",
     sortRank: 120,
     badge: "Job Market Paper",
-    status: "Under journal review",
+    status: "Revise and resubmit at European Economic Review",
     year: "2023",
     version: "Revised July 2026",
     authors: "With Michael Jetter and Christopher Parsons",
@@ -511,11 +554,11 @@ window.JPA_RESEARCH = [
     id: "remote-learning-comment",
     title: "A Comment on \"Delivering Remote Learning Using a Low-Tech Solution: Evidence from a Randomized Controlled Trial in Bangladesh\"",
     shortTitle: "Remote Learning Comment",
-    category: "working",
-    sortRank: 90,
-    status: "Revise and resubmit at Journal of Political Economy Microeconomics",
+    category: "accepted",
+    sortRank: 107,
+    status: "Accepted at Journal of Political Economy Microeconomics",
     year: "2025",
-    authors: "With Lenka Fiala, Jack Fitzgerald, Essi Kujansuu, Derek Mikola, David Valenta, Michael Wiebe, Matthew D. Webb, and Abel Brodeur",
+    authors: "Lenka Fiala, Jack Fitzgerald, Essi Kujansuu, Derek Mikola, David Valenta, Juan P. Aparicio, Michael Wiebe, Matthew D. Webb, and Abel Brodeur",
     authorsFull: ["Lenka Fiala", "Jack Fitzgerald", "Essi Kujansuu", "Derek Mikola", "David Valenta", "Juan P. Aparicio", "Michael Wiebe", "Matthew D. Webb", "Abel Brodeur"],
     venue: "Journal of Political Economy Microeconomics; I4R Discussion Paper Series",
     themes: ["Reproducibility", "Education", "Development"],
@@ -560,17 +603,15 @@ window.JPA_RESEARCH = [
     status: "Official I4R-Psychological Science collaboration; meta-paper in preparation",
     year: "2026",
     authors: "With Abel Brodeur, Ghina Abdul Baki, Luna Fazio, and collaborators",
-    venue: "Institute for Replication-Psychological Science collaboration",
-    privateDraft: true,
-    roleNote: "The meta-paper is in preparation and its final author list has not been finalized.",
+    venue: "I4R Discussion Paper Series",
+    omitAuthorMetadata: true,
     themes: ["Research credibility", "Psychological science", "Preregistration"],
     methods: ["Computational reproducibility", "Preregistration audit", "Multi-team project"],
-    abstract: "In a collaboration with Psychological Science, 63 independent groups assess data and code availability, identify coding and preregistration issues, and computationally reproduce published results. The project establishes a pre-reform baseline for reproducibility and reporting practices in the journal.",
-    summary: "A 63-team project audits reproducibility, reporting errors, and preregistration practices in Psychological Science.",
+    summary: "An I4R collaboration with Psychological Science used 67 teams to examine the computational reproducibility of 64 articles.",
     insight: "The project separates access to raw and final-analysis data from the broader question of whether published findings can be computationally reproduced.",
-    brief: "This collaboration with Psychological Science mobilizes 63 independent groups to audit materials availability, coding and preregistration issues, and computational reproducibility. It creates a pre-reform benchmark for how often published evidence can be reproduced from available data and code.",
-    visual: { type: "teams", accent: "#725f93", label: "63 teams", metric: "Psych science" },
+    visual: { type: "teams", accent: "#725f93", label: "67 teams", metric: "Psych science" },
     links: [
+      { label: "I4R Discussion Paper No. 326", url: "https://hdl.handle.net/10419/344024" },
       { label: "Psychological Science editorial", url: "https://journals.sagepub.com/doi/10.1177/09567976231221573" }
     ],
     featured: false
@@ -626,7 +667,7 @@ window.JPA_RESEARCH = [
     shortTitle: "Community Radios",
     category: "working",
     sortRank: 88,
-    status: "Under journal review",
+    status: "Revise and resubmit at Journal of Peace Research",
     year: "2025",
     authors: "With Gustavo Canavire-Bacarreza and Eric Neumayer",
     authorsFull: ["Juan P. Aparicio", "Gustavo Canavire-Bacarreza", "Eric Neumayer"],

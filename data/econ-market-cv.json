@@ -1,7 +1,7 @@
 {
   "name": "Juan P. Aparicio",
   "document_title": "Economics Job Market CV",
-  "updated": "September 2026",
+  "updated": "November 2026",
   "include_technical": false,
   "contact": {
     "email": "juposada93@gmail.com",
@@ -13,7 +13,7 @@
   },
   "academic_appointments": [
     {
-      "dates": "2024-present",
+      "dates": "May 2024 - Nov 2026",
       "title": "Research Scientist",
       "institution": "Institute for Replication, University of Ottawa, Ottawa, Canada"
     },
@@ -60,7 +60,7 @@
     "title": "Peacefully demobilizing rebels: Identities, emotional cues and the FARC",
     "url": "https://www.posadaaparicio.com/assets/docs/Juan_Aparicio_Job_Market_Paper.pdf",
     "coauthors": "with Michael Jetter and Christopher Parsons",
-    "status": "Under journal review",
+    "status": "Revise and resubmit at European Economic Review",
     "abstract": "In the early 2000s, the Colombian government broadcast radio messages during national-team football matches encouraging FARC combatants to demobilize. We combine match dates and kick-off times with spatial and temporal variation in rain-induced radio reception in a municipality-day panel covering 2003-2016. Family-oriented messages induced more than 1,000 demobilizations, while appeals to national unity had no detectable effect. Persuasion was strongest following unexpected losses, when negative emotional cues made family identity more salient. A model combining identity salience and emotional state, together with tests using holidays and local climatic anomalies, supports this mechanism. The results show that the effectiveness of persuasion depends on the interaction between message content, identity, and emotional context."
   },
   "publications": [
@@ -75,6 +75,12 @@
       "url": "https://doi.org/10.1093/ej/ueag040",
       "authors": "with Nikolai Cook, Derek Mikola, Ole Rogeberg, David Valenta, Michael Wiebe, Carl Bonander, and Abel Brodeur",
       "venue": "The Economic Journal, 2026"
+    },
+    {
+      "title": "A Comment on 'Delivering Remote Learning Using a Low-Tech Solution: Evidence from a Randomized Controlled Trial in Bangladesh'",
+      "url": "https://ideas.repec.org/p/zbw/i4rdps/241.html",
+      "authors": "Lenka Fiala, Jack Fitzgerald, Essi Kujansuu, Derek Mikola, David Valenta, Juan P. Aparicio, Michael Wiebe, Matthew D. Webb, and Abel Brodeur",
+      "venue": "Accepted at Journal of Political Economy Microeconomics; I4R Discussion Paper No. 241"
     },
     {
       "title": "Captivating news: Media attention and FARC kidnappings",
@@ -110,7 +116,7 @@
       "title": "You Speak, We Shoot: On the Unintended Consequences of Community Radios on Colombia's Violent Conflict",
       "url": "https://www.posadaaparicio.com/assets/docs/Aparicio_Canavire-Bacarreza_Neumayer_Community_Radios.pdf",
       "authors": "with Gustavo Canavire-Bacarreza and Eric Neumayer",
-      "status": "Under journal review",
+      "status": "Revise and resubmit at Journal of Peace Research",
       "summary": "Community-radio entry was associated with increased killings by right-wing paramilitaries but not by the FARC, illustrating how participatory media can disrupt territorial power.",
       "show_summary_on_cv": false
     },
@@ -136,9 +142,16 @@
       "show_summary_on_cv": false
     },
     {
-      "title": "Generative AI raises research productivity while expertise remains valuable",
-      "authors": "with David Valenta, Derek Mikola, Ghina Abdul Baki, Bruno Barbarioli, Luna Fazio, Lenka Fiala, the AI Replication Games Author Group, and Abel Brodeur",
-      "status": "Manuscript in preparation",
+      "title": "Generative AI boosts productivity across the expertise ladder",
+      "authors": "with David Valenta, Derek Mikola, Lenka Fiala, Ghina Abdul Baki, Luna Fazio, Bruno Barbarioli, et al",
+      "status": "Submitted to PNAS",
+      "show_summary_on_cv": false
+    },
+    {
+      "title": "Multi-agent Reproducibility Auditing with Verifiable Evidence",
+      "url": "https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7651342",
+      "authors": "Bruno Barbarioli, Juan Pablo Aparicio, Abel Brodeur, Ghina Abdul Baki, Luna Fazio, and David Valenta",
+      "status": "SSRN preprint, 2026",
       "show_summary_on_cv": false
     },
     {
@@ -156,17 +169,10 @@
     },
     {
       "title": "Mass Reproducibility in Psychological Science",
-      "url": "https://doi.org/10.1177/09567976231221573",
+      "url": "https://hdl.handle.net/10419/344024",
       "authors": "with Abel Brodeur, Ghina Abdul Baki, Luna Fazio, and collaborators",
-      "status": "Official Institute for Replication-Psychological Science collaboration; meta-paper in preparation",
-      "summary": "An official collaboration with Psychological Science for post-publication checks of reproducibility, robustness, and replicability; the linked editorial describes the partnership and the planned meta-paper.",
-      "show_summary_on_cv": false
-    },
-    {
-      "title": "A Comment on 'Delivering Remote Learning Using a Low-Tech Solution: Evidence from a Randomized Controlled Trial in Bangladesh'",
-      "url": "https://ideas.repec.org/p/zbw/i4rdps/241.html",
-      "authors": "with Lenka Fiala, Jack Fitzgerald, Essi Kujansuu, Derek Mikola, David Valenta, Michael Wiebe, Matthew D. Webb, and Abel Brodeur",
-      "status": "Revise and resubmit at Journal of Political Economy Microeconomics; I4R Discussion Paper Series",
+      "status": "I4R Discussion Paper No. 326 (2026)",
+      "summary": "An I4R collaboration with Psychological Science used 67 teams to examine the computational reproducibility of 64 articles.",
       "show_summary_on_cv": false
     }
   ],
@@ -239,6 +245,11 @@
     }
   ],
   "professional_experience": [
+    {
+      "dates": "Nov 2026-present",
+      "title": "AI and Data Engineer",
+      "institution": "Refine"
+    },
     {
       "dates": "2026",
       "title": "Consultant",

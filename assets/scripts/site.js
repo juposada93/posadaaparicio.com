@@ -45,6 +45,7 @@ function paperPageUrl(item) {
 function categoryLabel(category) {
   const labels = {
     published: "Published",
+    accepted: "Accepted",
     books: "Books and reports",
     working: "Working papers",
     wip: "Work in progress"
@@ -62,7 +63,7 @@ function isRedundantVenue(item) {
 function paperCard(item, compact = false) {
   const title = escapeHtml(item.title);
   const titleMarkup = `<a class="paper-title-link" href="${escapeHtml(paperPageUrl(item))}">${title}</a>`;
-  const dateMarkup = item.category === "working"
+  const dateMarkup = item.category === "working" || item.category === "accepted"
     ? ""
     : `<span>${escapeHtml(item.version || item.year)}</span>`;
   const doiMarkup = item.doi
