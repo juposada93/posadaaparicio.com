@@ -89,6 +89,7 @@ function heroLinkList(item) {
 
 function authorLine(item) {
   const authors = item.authorsFull && item.authorsFull.length > 0 ? item.authorsFull : [item.authors];
+  if (item.partialAuthorList) return `${authors.join(", ")}, et al.`;
   if (authors.length > 10) {
     return `${authors.slice(0, 6).join(", ")}, and ${authors.length - 6} others (${authors.length} authors)`;
   }
@@ -334,7 +335,7 @@ function researchItemList(items) {
         name: item.title,
         // Cap the roster in list context; the full author list lives in the
         // paper page's citation_author meta tags, which Scholar reads.
-        ...(item.omitAuthorMetadata ? {} : { author: authorObjects(item).slice(0, 10) }),
+        ...(item.omitAuthorMetadata || item.partialAuthorList ? {} : { author: authorObjects(item).slice(0, 10) }),
         ...(["working", "accepted"].includes(item.category) ? {} : { datePublished: item.year }),
         isPartOf: item.venue,
         identifier: item.doi || undefined,
@@ -359,7 +360,7 @@ function replaceResearchJsonLd(items) {
 function citationMeta(item) {
   // Scholar inclusion guidelines: only emit citation_* tags for items with a
   // public full text (DOI or link); skip work in progress entirely.
-  if (item.category === "wip" || item.privateDraft || item.omitAuthorMetadata) return "";
+  if (item.category === "wip" || item.privateDraft || item.omitAuthorMetadata || item.partialAuthorList) return "";
   if (!item.doi && (!item.links || item.links.length === 0)) return "";
   const authors = item.authorsFull && item.authorsFull.length > 0 ? item.authorsFull : ["Juan P. Aparicio"];
   const pdfLink = (item.links || []).find((link) => /\.pdf(?:$|\?)/i.test(link.url));
@@ -396,7 +397,7 @@ function articleJsonLd(item) {
     name: item.title,
     headline: item.title,
     description: item.summary,
-    ...(item.omitAuthorMetadata ? {} : { author: authorObjects(item).slice(0, 10) }),
+    ...(item.omitAuthorMetadata || item.partialAuthorList ? {} : { author: authorObjects(item).slice(0, 10) }),
     ...(["working", "accepted"].includes(item.category) ? {} : { datePublished: item.year }),
     isPartOf: item.venue,
     about: item.themes,
@@ -440,7 +441,9 @@ function footer() {
 function bibtex(item) {
   if (item.category === "wip" || item.privateDraft || item.omitAuthorMetadata) return "";
   const authors = item.authorsFull && item.authorsFull.length > 0 ? item.authorsFull : ["Juan P. Aparicio"];
-  const authorField = authors.length > 10 ? `${authors.slice(0, 6).join(" and ")} and others` : authors.join(" and ");
+  const authorField = item.partialAuthorList
+    ? `${authors.join(" and ")} and others`
+    : authors.length > 10 ? `${authors.slice(0, 6).join(" and ")} and others` : authors.join(" and ");
   const keyYear = item.category === "working" ? "" : item.year;
   const key = `aparicio${keyYear}${item.id.replace(/-.*$/, "")}`;
   const doi = item.doi ? `,\n  doi = {${doiValue(item.doi)}}` : "";
@@ -454,6 +457,10 @@ function bibtex(item) {
   }
   if (item.category === "books") {
     return `@book{${key},\n  title = {${item.title}},\n  author = {${authorField}},\n  publisher = {${item.venue}},\n  year = {${item.year}}${doi}${url}\n}`;
+  }
+  if (item.workingPaperNumber) {
+    // An issued discussion paper has a citable year, unlike a circulating draft.
+    return `@techreport{${key},\n  title = {${item.title}},\n  author = {${authorField}},\n  institution = {Institute for Replication},\n  type = {I4R Discussion Paper},\n  number = {${item.workingPaperNumber}},\n  year = {${item.year}}${url}\n}`;
   }
   if (!item.venue || item.venue === "Working paper") {
     return `@unpublished{${key},\n  title = {${item.title}},\n  author = {${authorField}},\n  note = {Working paper}${doi}${url}\n}`;

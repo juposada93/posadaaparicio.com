@@ -105,7 +105,8 @@ No Way Out: Violence at Home, Violence en Route, and the Suppression of Afghan M
 with Christopher Parsons and Melissa Siegel. Working paper.
 
 Generative AI boosts productivity across the expertise ladder
-with David Valenta, Derek Mikola, Lenka Fiala, Ghina Abdul Baki, Luna Fazio, Bruno Barbarioli, et al. Submitted to PNAS.
+with David Valenta, Derek Mikola, Lenka Fiala, Ghina Abdul Baki, Luna Fazio, Bruno Barbarioli, et al. I4R Discussion Paper No. 349 (2026); submitted to PNAS.
+https://www.rwi-essen.de/i4r-discussion-paper-series/1/generative-ai-boosts-productivity-across-the-expertise-26112601
 
 Multi-agent Reproducibility Auditing with Verifiable Evidence
 Bruno Barbarioli, Juan Pablo Aparicio, Abel Brodeur, Ghina Abdul Baki, Luna Fazio, and David Valenta. SSRN preprint, 2026.

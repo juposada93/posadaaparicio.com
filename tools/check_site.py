@@ -5,6 +5,7 @@ from __future__ import annotations
 from collections import Counter
 from html.parser import HTMLParser
 import json
+import re
 from pathlib import Path
 from urllib.parse import unquote, urlparse
 
@@ -192,6 +193,15 @@ def main() -> None:
                 '"datePublished"': "structured data",
                 "  year = {": "BibTeX",
             }
+            # Numbered I4R releases may give their issue year in BibTeX.
+            # Do not expose publication dates in journal-style metadata.
+            if re.search(
+                r'<code>@techreport\{[^<]+?\n  type = \{I4R Discussion Paper\},'
+                r'\n  number = \{[0-9]+\},\n  year = \{[0-9]{4}\},'
+                r'\n  url = \{https://www\.rwi-essen\.de/i4r-discussion-paper-series/[^}]+\}',
+                source,
+            ):
+                del forbidden_date_markup["  year = {"]
             for marker, location in forbidden_date_markup.items():
                 if marker in source:
                     errors.append(

@@ -52,7 +52,9 @@ window.JPA_RESEARCH = [
     "Luna Fazio",
     "Bruno Barbarioli"
   ],
-  "venue": "Working paper",
+  "venue": "I4R Discussion Paper Series",
+  "workingPaperNumber": "349",
+  "partialAuthorList": true,
   "themes": [
     "Applied AI",
     "Research productivity",
@@ -71,7 +73,9 @@ window.JPA_RESEARCH = [
     "label": "AI assistance",
     "metric": "Expertise"
   },
-  "links": [],
+  "links": [
+    { "label": "I4R Discussion Paper No. 349", "url": "https://www.rwi-essen.de/i4r-discussion-paper-series/1/generative-ai-boosts-productivity-across-the-expertise-26112601" }
+  ],
   "featured": false
 },
 {
