@@ -605,11 +605,12 @@ window.JPA_RESEARCH = [
     shortTitle: "Remote Learning Comment",
     category: "accepted",
     sortRank: 107,
-    status: "Accepted at Journal of Political Economy Microeconomics",
-    year: "2025",
+    status: "Just Accepted",
+    year: "2026",
+    doi: "https://doi.org/10.1086/745316",
     authors: "Lenka Fiala, Jack Fitzgerald, Essi Kujansuu, Derek Mikola, David Valenta, Juan P. Aparicio, Michael Wiebe, Matthew D. Webb, and Abel Brodeur",
     authorsFull: ["Lenka Fiala", "Jack Fitzgerald", "Essi Kujansuu", "Derek Mikola", "David Valenta", "Juan P. Aparicio", "Michael Wiebe", "Matthew D. Webb", "Abel Brodeur"],
-    venue: "Journal of Political Economy Microeconomics; I4R Discussion Paper Series",
+    venue: "Journal of Political Economy Microeconomics",
     themes: ["Reproducibility", "Education", "Development"],
     methods: ["Replication audit", "RCT diagnostics", "Sensitivity analysis"],
     abstract: "Wang et al. (2024) report that Bangladeshi students randomly given access to lessons on a phone server saw significant learning gains during COVID-19 school closures. We identify three sets of anomalies. First, this experiment shares participants with another experiment conducted simultaneously in the same region, but test scores for the same children systematically differ between the two experiments. Second, test scores for treated participants exhibit a uniform upward shift that is completely insensitive to the number of lessons children complete. Third, numerous documentation inconsistencies (e.g., concerning survey materials, randomization procedures, etc.) cast doubt on the study's data.",
@@ -617,7 +618,8 @@ window.JPA_RESEARCH = [
     insight: "Replication checks translate into practical lessons about which education results to build on.",
     visual: { type: "commentAudit", accent: "#b05c37", label: "Comment", metric: "I4R" },
     links: [
-      { label: "I4R Discussion Paper", url: "https://ideas.repec.org/p/zbw/i4rdps/241.html" }
+      { label: "Journal DOI (Just Accepted)", url: "https://doi.org/10.1086/745316" },
+      { label: "I4R Discussion Paper No. 241", url: "https://ideas.repec.org/p/zbw/i4rdps/241.html" }
     ],
     featured: false
   },
