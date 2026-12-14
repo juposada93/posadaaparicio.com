@@ -136,15 +136,14 @@ def main() -> None:
     canonical_text = ROOT / "assets/docs/Juan_Aparicio_Economics_Job_Market_CV.txt"
     legacy_text = ROOT / "assets/docs/Juan_P_Aparicio_public_CV.txt"
     if canonical_cv.read_bytes() != legacy_cv.read_bytes():
-        errors.append("legacy PDF CV alias differs from the canonical job-market CV")
+        errors.append("legacy PDF CV alias differs from the canonical CV")
     if canonical_text.read_text(encoding="utf-8") != legacy_text.read_text(encoding="utf-8"):
-        errors.append("legacy text CV alias differs from the canonical job-market CV")
+        errors.append("legacy text CV alias differs from the canonical CV")
 
     required_phrases = {
-        ROOT / "index.html": "Job Market Paper",
-        ROOT / "research.html": "Job Market Paper",
-        ROOT / "cv.html": "Job Market Paper",
-        ROOT / "papers/demobilizing-rebels.html": "Job Market Paper",
+        ROOT / "index.html": "Featured research",
+        ROOT / "research.html": "Featured research",
+        ROOT / "papers/demobilizing-rebels.html": "Featured research",
     }
     for page, phrase in required_phrases.items():
         if phrase not in page.read_text(encoding="utf-8"):

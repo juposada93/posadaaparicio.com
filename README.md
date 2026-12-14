@@ -7,11 +7,11 @@ Static professional website for `posadaaparicio.com`.
 - `index.html` - homepage.
 - `research.html` - full research list with filterable paper cards.
 - `teaching.html` - teaching, evaluations, supervision, and service.
-- `cv.html` - web-readable economics job market CV summary and PDF link.
+- `cv.html` - web-readable CV summary and PDF link.
 - `contact.html` - public contact options.
 - `data/research.js` - source of truth for research cards.
-- `data/econ-market-cv.json` - source for the economics job market CV.
-- `tools/build_econ_market_cv.py` - regenerates the job market CV in `assets/docs/`.
+- `data/econ-market-cv.json` - source for the public CV.
+- `tools/build_econ_market_cv.py` - regenerates the public CV in `assets/docs/`.
 - `tools/check_site.py` - validates internal references, page structure, metadata, and JSON-LD.
 
 ## Local preview
@@ -32,7 +32,7 @@ configured in the domain account before the custom domain resolves.
 
 ## Updating content
 
-Edit `data/research.js` for paper titles, statuses, links, and visual-card metadata. Edit `data/econ-market-cv.json` for the job market CV and regenerate the website files:
+Edit `data/research.js` for paper titles, statuses, links, and visual-card metadata. Edit `data/econ-market-cv.json` for the public CV and regenerate the website files:
 
 ```bash
 /Users/pablo/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/bin/python3 tools/build_econ_market_cv.py
@@ -41,7 +41,7 @@ node tools/build_research_pages.mjs
 /Users/pablo/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/bin/python3 tools/check_site.py
 ```
 
-`Juan_P_Aparicio_public_CV.pdf` and `.txt` are compatibility aliases for old links. The public-CV builder now copies the current economics job-market CV to those paths; do not maintain a second CV source.
+`Juan_P_Aparicio_public_CV.pdf` and `.txt` are compatibility aliases for old links. The public-CV builder now copies the current CV to those paths; do not maintain a second CV source.
 
 ## Before publishing
 
