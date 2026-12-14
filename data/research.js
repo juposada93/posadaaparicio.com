@@ -40,7 +40,7 @@ window.JPA_RESEARCH = [
   "shortTitle": "AI and Research Productivity",
   "category": "working",
   "sortRank": 94.5,
-  "status": "Submitted to PNAS",
+  "status": "I4R Discussion Paper No. 349; CESifo Working Paper No. 13138",
   "year": "2026",
   "authors": "With David Valenta, Derek Mikola, Lenka Fiala, Ghina Abdul Baki, Luna Fazio, Bruno Barbarioli, et al.",
   "authorsFull": [
@@ -74,7 +74,52 @@ window.JPA_RESEARCH = [
     "metric": "Expertise"
   },
   "links": [
-    { "label": "I4R Discussion Paper No. 349", "url": "https://www.rwi-essen.de/i4r-discussion-paper-series/1/generative-ai-boosts-productivity-across-the-expertise-26112601" }
+    { "label": "I4R Discussion Paper No. 349", "url": "https://www.rwi-essen.de/i4r-discussion-paper-series/1/generative-ai-boosts-productivity-across-the-expertise-26112601" },
+    { "label": "CESifo Working Paper No. 13138 (PDF)", "url": "https://www.ifo.de/DocDL/cesifo1_wp13138.pdf" }
+  ],
+  "featured": false
+},
+{
+  "id": "reproducibility-methods-fields",
+  "title": "Reproducibility, Robustness, and Randomization: Evidence from 274 Social Science Articles",
+  "shortTitle": "Reproducibility, Robustness, and Randomization",
+  "category": "working",
+  "sortRank": 95,
+  "year": "2026",
+  "status": "I4R Discussion Paper No. 364",
+  "venue": "I4R Discussion Paper Series",
+  "authors": "Nikolai Cook, Derek Mikola, Juan P. Aparicio, Lenka Fiala, Ghina Abdul Baki, and Abel Brodeur",
+  "authorsFull": [
+    "Nikolai Cook",
+    "Derek Mikola",
+    "Juan P. Aparicio",
+    "Lenka Fiala",
+    "Ghina Abdul Baki",
+    "Abel Brodeur"
+  ],
+  "themes": [
+    "Research credibility",
+    "Research design",
+    "Open science"
+  ],
+  "methods": [
+    "Computational reproduction",
+    "Robustness analysis",
+    "Forecast elicitation"
+  ],
+  "summary": "Assesses computational reproducibility and robustness across 274 published economics and political science articles.",
+  "insight": "Robustness varies across fields and identification methods; in this sample, methods using randomization were more robust.",
+  "visual": {
+    "type": "audit",
+    "accent": "#476d78",
+    "label": "Reproduction and robustness",
+    "metric": "274 articles"
+  },
+  "links": [
+    {
+      "label": "I4R discussion paper (PDF)",
+      "url": "https://www.econstor.eu/bitstream/10419/345384/1/I4R-DP364.pdf"
+    }
   ],
   "featured": false
 },
@@ -574,28 +619,6 @@ window.JPA_RESEARCH = [
     links: [
       { label: "I4R Discussion Paper", url: "https://ideas.repec.org/p/zbw/i4rdps/241.html" }
     ],
-    featured: false
-  },
-  {
-    id: "reproducibility-methods-fields",
-    title: "The Reproducibility and Robustness of Economics and Political Science by Method and Field",
-    shortTitle: "Reproducibility by Method and Field",
-    category: "working",
-    sortRank: 101,
-    status: "Manuscript in preparation; restricted-circulation draft",
-    year: "2026",
-    authors: "With Abel Brodeur, Derek Mikola, Nikolai Cook, Lenka Fiala, Ghina Abdul Baki, et al.",
-    venue: "Manuscript in preparation",
-    privateDraft: true,
-    roleNote: "The current draft has a provisional author list; Juan P. Aparicio is named in its byline and contribution statement.",
-    themes: ["Research credibility", "Political science", "Economics"],
-    methods: ["Mass replication", "Many-analyst design", "Forecast elicitation"],
-    abstract: "This project synthesizes computational reproducibility and robustness evidence from 248 published economics and political-science studies. More than 1,000 researchers conducted over 15,000 reanalyses, allowing the project to compare reproducibility and robustness across methods and fields.",
-    summary: "A mass replication project compares reproducibility and robustness across methods and fields in economics and political science.",
-    insight: "The project uses a many-analyst design to show how reproducibility and robustness vary systematically across research designs and subfields.",
-    brief: "Using 248 published studies and more than 15,000 reanalyses by over 1,000 researchers, this project maps computational reproducibility and robustness across economics and political science. It combines a many-analyst approach with researcher forecasts to compare patterns across methods and fields.",
-    visual: { type: "audit", accent: "#476d78", label: "Mass replication", metric: "248 studies" },
-    links: [],
     featured: false
   },
   {
