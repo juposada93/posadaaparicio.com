@@ -24,6 +24,7 @@ window.JPA_RESEARCH = [
     "Courier strikes"
   ],
   "summary": "Studies food-delivery couriers and traffic crashes using city-level platform entry and detailed crash records in Colombian cities.",
+  "detailSummary": "The paper studies how food-delivery platforms affect traffic crashes in Colombian cities. It combines city-level platform entry with geocoded crash records and courier strikes, examining why citywide fatality estimates can miss localized risks around food outlets and meal times.",
   "insight": "Citywide fatality estimates can miss localized crash risks around restaurants, delivery destinations, and meal times.",
   "visual": {
     "type": "network",
@@ -40,7 +41,7 @@ window.JPA_RESEARCH = [
   "shortTitle": "AI and Research Productivity",
   "category": "working",
   "sortRank": 94.5,
-  "status": "Submitted to PNAS",
+  "status": "I4R Discussion Paper No. 349; CESifo Working Paper No. 13138",
   "year": "2026",
   "authors": "With David Valenta, Derek Mikola, Lenka Fiala, Ghina Abdul Baki, Luna Fazio, Bruno Barbarioli, et al.",
   "authorsFull": [
@@ -66,6 +67,7 @@ window.JPA_RESEARCH = [
     "Human-AI collaboration"
   ],
   "summary": "Studies access to generative AI among 276 researchers who reproduced results, searched for errors, proposed robustness checks, and wrote referee reports.",
+  "detailSummary": "In a randomized research exercise with 276 participants, from undergraduates to senior academics, access to recent generative AI improved reproduction success, verified error detection, expert-approved robustness checks, and referee reports. Comparisons with the earlier exercise do not isolate changes in AI capability.",
   "insight": "AI assistance improved successful reproduction, discovery of verified errors, production of expert-approved robustness checks, and referee-report quality.",
   "visual": {
     "type": "network",
@@ -74,7 +76,53 @@ window.JPA_RESEARCH = [
     "metric": "Expertise"
   },
   "links": [
-    { "label": "I4R Discussion Paper No. 349", "url": "https://www.rwi-essen.de/i4r-discussion-paper-series/1/generative-ai-boosts-productivity-across-the-expertise-26112601" }
+    { "label": "I4R Discussion Paper No. 349", "url": "https://www.rwi-essen.de/i4r-discussion-paper-series/1/generative-ai-boosts-productivity-across-the-expertise-26112601" },
+    { "label": "CESifo Working Paper No. 13138 (PDF)", "url": "https://www.ifo.de/DocDL/cesifo1_wp13138.pdf" }
+  ],
+  "featured": false
+},
+{
+  "id": "reproducibility-methods-fields",
+  "title": "Reproducibility, Robustness, and Randomization: Evidence from 274 Social Science Articles",
+  "shortTitle": "Reproducibility, Robustness, and Randomization",
+  "category": "working",
+  "sortRank": 95,
+  "year": "2026",
+  "status": "I4R Discussion Paper No. 364",
+  "venue": "I4R Discussion Paper Series",
+  "authors": "Nikolai Cook, Derek Mikola, Juan P. Aparicio, Lenka Fiala, Ghina Abdul Baki, and Abel Brodeur",
+  "authorsFull": [
+    "Nikolai Cook",
+    "Derek Mikola",
+    "Juan P. Aparicio",
+    "Lenka Fiala",
+    "Ghina Abdul Baki",
+    "Abel Brodeur"
+  ],
+  "themes": [
+    "Research credibility",
+    "Research design",
+    "Open science"
+  ],
+  "methods": [
+    "Computational reproduction",
+    "Robustness analysis",
+    "Forecast elicitation"
+  ],
+  "summary": "Assesses computational reproducibility and robustness across 274 published economics and political science articles.",
+  "detailSummary": "A review of 274 economics and political science articles finds that reproducibility and robustness vary across fields and research designs. In this sample, estimates from randomized designs were more robust than those from quasi-experimental methods, while expert forecasts understated reproducibility.",
+  "insight": "Robustness varies across fields and identification methods; in this sample, methods using randomization were more robust.",
+  "visual": {
+    "type": "audit",
+    "accent": "#476d78",
+    "label": "Reproduction and robustness",
+    "metric": "274 articles"
+  },
+  "links": [
+    {
+      "label": "I4R discussion paper (PDF)",
+      "url": "https://www.econstor.eu/bitstream/10419/345384/1/I4R-DP364.pdf"
+    }
   ],
   "featured": false
 },
@@ -108,6 +156,7 @@ window.JPA_RESEARCH = [
     "Human verification"
   ],
   "summary": "Proposes a multi-agent reproducibility audit protocol linking findings to source evidence, documented decisions, and human-verifiable checks.",
+  "detailSummary": "The authors propose a reproducibility audit in which multiple agents record their decisions and tie each finding to evidence. Human reviewers can retrace the checks and verify reported discrepancies.",
   "insight": "The protocol makes audit findings easier for a human reviewer to independently verify.",
   "visual": {
     "type": "codeAudit",
@@ -167,6 +216,7 @@ window.JPA_RESEARCH = [
     themes: ["Crime", "Policy", "Markets"],
     methods: ["Market diagnostics", "Institutional analysis", "Policy design"],
     summary: "Policy-facing analysis of illicit liquor and tobacco markets and organized-crime dynamics.",
+    detailSummary: "The book examines how informality, organized crime, taxation, and local enforcement shape illicit cigarette and liquor markets in Colombia. It combines quantitative and qualitative evidence with case studies in Antioquia and Bolívar to inform enforcement policy.",
     insight: "Combines market characterization with institutional constraints to inform enforcement strategy.",
     visual: { type: "network", accent: "#7b5f23", label: "Illicit market", metric: "Policy" },
     links: [
@@ -180,28 +230,25 @@ window.JPA_RESEARCH = [
     shortTitle: "Demobilizing Rebels",
     category: "working",
     sortRank: 120,
-    badge: "Job Market Paper",
-    status: "Revise and resubmit at European Economic Review",
+    status: "R&R at European Economic Review",
     year: "2023",
     version: "Revised July 2026",
     authors: "With Michael Jetter and Christopher Parsons",
     authorsFull: ["Juan P. Aparicio", "Michael Jetter", "Christopher Parsons"],
-    venue: "Job Market Paper; earlier version: IZA Discussion Paper No. 16054",
+    venue: "Working paper; earlier version: IZA Discussion Paper No. 16054",
     roleNote: "The project grew out of Chapters 3 and 4 of Juan P. Aparicio's doctoral dissertation.",
-    abstract: "In 2005, the Colombian government started airing messages during games of the national football team, urging FARC rebels to demobilize. We study the strategy's effectiveness using game dates, kick-off times, and spatial-temporal variation in rain-induced signal strength at the municipality-day level from 2003-2016. Findings suggest over 1,000 rebels demobilized after games that aired family-themed, but not national-unity-themed, messages. Demobilizations spiked particularly after unexpected losses. We then model a rebel's decision by combining identity salience with the persuasive power of transient emotional states, and corroborate the model's predictions using family-specific holidays and unusually cold local weather.",
     themes: ["Conflict", "Identity", "Behavioral"],
     methods: ["Rain-induced signal variation", "Daily panel data", "Theoretical model"],
-    summary: "Radio messages aired during national-team football matches persuaded FARC fighters to demobilize: family-themed appeals brought home more than 1,000 rebels, while national-unity appeals did not.",
-    insight: "Persuasion worked when identity and emotional cues aligned — messages landed hardest right after unexpected losses.",
-    brief: "Can a government talk rebels into coming home? Colombia broadcast demobilization appeals during national-team football matches. Using game dates, kick-off times, and rain-induced variation in radio signal strength over 2003-2016, we estimate that family-themed messages persuaded more than 1,000 FARC fighters to demobilize, while national-unity messages had no detectable effect. Messages were most persuasive when heard during unexpected losses, when family ties were front of mind — a mechanism we formalize in a model of identity and emotions and validate using family-specific holidays and local climate anomalies.",
-    visual: { type: "signal", accent: "#2f6f5e", label: "Signal x emotion", metric: "1,000+" },
+    summary: "A working paper by Juan P. Aparicio, Michael Jetter, and Christopher Parsons.",
+    detailSummary: "The paper examines whether radio appeals aired during Colombia’s national-team football matches led FARC members to demobilize. The authors compare family-oriented and national-unity messages using differences in match timing and rain-related radio reception. They find that family-oriented appeals increased demobilization, while appeals to national unity had no detectable effect.",
+    visual: { type: "signal", accent: "#2f6f5e", label: "Signal × emotion", metric: "" },
     video: "https://www.youtube.com/watch?v=cx1D6QZw8yk",
     links: [
       { label: "Download current paper (PDF)", url: "/assets/docs/Juan_Aparicio_Job_Market_Paper.pdf" },
       { label: "Earlier IZA version", url: "https://www.iza.org/publications/dp/16054/peacefully-demobilizing-rebels-identity-emotional-cues-and-the-farc" },
       { label: "Video presentation", url: "https://www.youtube.com/watch?v=cx1D6QZw8yk" }
     ],
-    featured: true
+    featured: false
   },
   {
     id: "hiding-the-children",
@@ -209,7 +256,7 @@ window.JPA_RESEARCH = [
     shortTitle: "Hiding the Children",
     category: "working",
     sortRank: 115,
-    status: "Under journal review",
+    status: "Working paper",
     year: "2026",
     authors: "Juan P. Aparicio",
     authorsFull: ["Juan P. Aparicio"],
@@ -560,11 +607,12 @@ window.JPA_RESEARCH = [
     shortTitle: "Remote Learning Comment",
     category: "accepted",
     sortRank: 107,
-    status: "Accepted at Journal of Political Economy Microeconomics",
-    year: "2025",
+    status: "Just Accepted",
+    year: "2026",
+    doi: "https://doi.org/10.1086/745316",
     authors: "Lenka Fiala, Jack Fitzgerald, Essi Kujansuu, Derek Mikola, David Valenta, Juan P. Aparicio, Michael Wiebe, Matthew D. Webb, and Abel Brodeur",
     authorsFull: ["Lenka Fiala", "Jack Fitzgerald", "Essi Kujansuu", "Derek Mikola", "David Valenta", "Juan P. Aparicio", "Michael Wiebe", "Matthew D. Webb", "Abel Brodeur"],
-    venue: "Journal of Political Economy Microeconomics; I4R Discussion Paper Series",
+    venue: "Journal of Political Economy Microeconomics",
     themes: ["Reproducibility", "Education", "Development"],
     methods: ["Replication audit", "RCT diagnostics", "Sensitivity analysis"],
     abstract: "Wang et al. (2024) report that Bangladeshi students randomly given access to lessons on a phone server saw significant learning gains during COVID-19 school closures. We identify three sets of anomalies. First, this experiment shares participants with another experiment conducted simultaneously in the same region, but test scores for the same children systematically differ between the two experiments. Second, test scores for treated participants exhibit a uniform upward shift that is completely insensitive to the number of lessons children complete. Third, numerous documentation inconsistencies (e.g., concerning survey materials, randomization procedures, etc.) cast doubt on the study's data.",
@@ -572,30 +620,9 @@ window.JPA_RESEARCH = [
     insight: "Replication checks translate into practical lessons about which education results to build on.",
     visual: { type: "commentAudit", accent: "#b05c37", label: "Comment", metric: "I4R" },
     links: [
-      { label: "I4R Discussion Paper", url: "https://ideas.repec.org/p/zbw/i4rdps/241.html" }
+      { label: "Journal DOI (Just Accepted)", url: "https://doi.org/10.1086/745316" },
+      { label: "I4R Discussion Paper No. 241", url: "https://ideas.repec.org/p/zbw/i4rdps/241.html" }
     ],
-    featured: false
-  },
-  {
-    id: "reproducibility-methods-fields",
-    title: "The Reproducibility and Robustness of Economics and Political Science by Method and Field",
-    shortTitle: "Reproducibility by Method and Field",
-    category: "working",
-    sortRank: 101,
-    status: "Manuscript in preparation; restricted-circulation draft",
-    year: "2026",
-    authors: "With Abel Brodeur, Derek Mikola, Nikolai Cook, Lenka Fiala, Ghina Abdul Baki, et al.",
-    venue: "Manuscript in preparation",
-    privateDraft: true,
-    roleNote: "The current draft has a provisional author list; Juan P. Aparicio is named in its byline and contribution statement.",
-    themes: ["Research credibility", "Political science", "Economics"],
-    methods: ["Mass replication", "Many-analyst design", "Forecast elicitation"],
-    abstract: "This project synthesizes computational reproducibility and robustness evidence from 248 published economics and political-science studies. More than 1,000 researchers conducted over 15,000 reanalyses, allowing the project to compare reproducibility and robustness across methods and fields.",
-    summary: "A mass replication project compares reproducibility and robustness across methods and fields in economics and political science.",
-    insight: "The project uses a many-analyst design to show how reproducibility and robustness vary systematically across research designs and subfields.",
-    brief: "Using 248 published studies and more than 15,000 reanalyses by over 1,000 researchers, this project maps computational reproducibility and robustness across economics and political science. It combines a many-analyst approach with researcher forecasts to compare patterns across methods and fields.",
-    visual: { type: "audit", accent: "#476d78", label: "Mass replication", metric: "248 studies" },
-    links: [],
     featured: false
   },
   {
@@ -604,7 +631,7 @@ window.JPA_RESEARCH = [
     shortTitle: "Psychological Science Reproducibility",
     category: "working",
     sortRank: 100,
-    status: "Official I4R-Psychological Science collaboration; meta-paper in preparation",
+    status: "I4R Discussion Paper No. 326",
     year: "2026",
     authors: "With Abel Brodeur, Ghina Abdul Baki, Luna Fazio, and collaborators",
     venue: "I4R Discussion Paper Series",
@@ -612,6 +639,7 @@ window.JPA_RESEARCH = [
     themes: ["Research credibility", "Psychological science", "Preregistration"],
     methods: ["Computational reproducibility", "Preregistration audit", "Multi-team project"],
     summary: "An I4R collaboration with Psychological Science used 67 teams to examine the computational reproducibility of 64 articles.",
+    detailSummary: "Sixty-seven independent teams audited 64 Psychological Science articles. They checked whether data and code were available, whether analyses followed their preregistrations, and whether main numerical results could be reproduced.",
     insight: "The project separates access to raw and final-analysis data from the broader question of whether published findings can be computationally reproduced.",
     visual: { type: "teams", accent: "#725f93", label: "67 teams", metric: "Psych science" },
     links: [
@@ -634,6 +662,7 @@ window.JPA_RESEARCH = [
     themes: ["Health economics", "Palliative care", "Colombia"],
     methods: ["Administrative claims", "Risk-set matching", "Prediction"],
     summary: "Earlier specialist access is associated with lower recorded consultation and procedure costs than delayed access in Colombian health claims.",
+    detailSummary: "In Colombian health claims for 136,113 patients, recorded service values rose 28.6% after first specialist contact in a before-and-after comparison. Matching early patients to similar patients referred later reverses that pattern: earlier access is associated with about 25% lower recorded consultation and procedure values. Ranking patients by prior spending captures most of the targeting value of a more complex model.",
     insight: "A simple prior-spending rule captures much of the targeting value of a more complex machine-learning approach.",
     brief: "Using Colombia's national health claims and risk-set matching, this paper studies how the timing of pain-and-palliative-care access relates to subsequent spending. Earlier specialist access is associated with lower recorded consultation and procedure values, while a simple prior-spending rule captures most of the value of more complex targeting.",
     visual: { type: "audit", accent: "#a56a3d", label: "Earlier access", metric: "Health claims" },
@@ -671,7 +700,7 @@ window.JPA_RESEARCH = [
     shortTitle: "Community Radios",
     category: "working",
     sortRank: 88,
-    status: "Revise and resubmit at Journal of Peace Research",
+    status: "Under review",
     year: "2025",
     authors: "With Gustavo Canavire-Bacarreza and Eric Neumayer",
     authorsFull: ["Juan P. Aparicio", "Gustavo Canavire-Bacarreza", "Eric Neumayer"],
@@ -714,6 +743,7 @@ window.JPA_RESEARCH = [
     "Route comparisons"
   ],
   "summary": "Links Afghan household migration histories to local and route-level violence to study when conflict prevents people from leaving.",
+  "detailSummary": "The study links Afghan household migration histories to geocoded conflict near homes and along exit routes. It finds fewer departures when violence increases in either location, a pattern consistent with conflict preventing people from leaving.",
   "insight": "The draft finds fewer departures when violence rises near home or along exit routes, consistent with involuntary immobility.",
   "visual": {
     "type": "migration",
@@ -749,6 +779,7 @@ window.JPA_RESEARCH = [
     "Composition decomposition"
   ],
   "summary": "Studies candidate entry and electoral selection in U.S. gubernatorial primaries and general elections, with comparisons to House and Senate races.",
+  "detailSummary": "Using candidate-level data on U.S. gubernatorial primaries and general elections, with comparisons to House and Senate races, the paper separates changes in who runs from changes in voter preferences. It links more extreme nominees to the candidate pool even as primary voters increasingly favor more moderate candidates.",
   "insight": "The draft links growing nominee extremity to changes in who runs, even as primary voters increasingly favor more moderate candidates.",
   "visual": {
     "type": "spectrum",
@@ -759,25 +790,6 @@ window.JPA_RESEARCH = [
   "links": [],
   "featured": false
 },
-  {
-    id: "garage-churches",
-    title: "Preaching Change: The Effect of Evangelical Churches on Crime in Colombian Cities",
-    shortTitle: "Garage Churches and Crime",
-    category: "wip",
-    sortRank: 85,
-    status: "Work in progress",
-    year: "2026",
-    authors: "With Thomas Lloyd and María Medellín Esguerra",
-    authorsFull: ["Juan P. Aparicio", "Thomas Lloyd", "María Medellín Esguerra"],
-    venue: "Project in progress",
-    themes: ["Crime", "Religion", "Colombia"],
-    methods: ["Geocoded data", "Spatial analysis", "Administrative records"],
-    summary: "Studies whether the expansion of evangelical churches changes crime in Colombian cities.",
-    insight: "Connects neighborhood-level religious organization to the local institutions that shape violence and crime.",
-    visual: { type: "network", accent: "#725a43", label: "Church entry", metric: "Cities" },
-    links: [],
-    featured: false
-  },
   {
     id: "internet-demand",
     title: "Demanda de internet: el sector mayorista de telecomunicaciones colombiano [Internet Demand: The Colombian Wholesale Telecommunications Sector]",

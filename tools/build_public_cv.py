@@ -1,4 +1,4 @@
-"""Maintain legacy public-CV URLs as aliases of the current job-market CV."""
+"""Maintain legacy public-CV URLs as aliases of the current public CV."""
 
 from pathlib import Path
 import shutil

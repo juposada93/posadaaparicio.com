@@ -47,8 +47,7 @@ function categoryLabel(category) {
     published: "Published",
     accepted: "Accepted",
     books: "Books and reports",
-    working: "Working papers",
-    wip: "Work in progress"
+    working: "Working papers"
   };
 
   return labels[category] || category;
@@ -92,7 +91,7 @@ function paperCard(item, compact = false) {
         ${statusMarkup}
         ${doiMarkup}
         <p>${escapeHtml(item.summary)}</p>
-        ${compact ? "" : `<p class="paper-insight">${escapeHtml(item.insight)}</p>`}
+        ${compact || !item.insight ? "" : `<p class="paper-insight">${escapeHtml(item.insight)}</p>`}
         <div class="tag-row">${tags(item.themes)}</div>
         <div class="paper-links">${linkList(item.links)}</div>
       </div>
@@ -270,6 +269,10 @@ function setupFilters() {
     });
     button.classList.add("is-active");
     button.setAttribute("aria-pressed", "true");
+
+    grid.querySelectorAll("[data-research-group]").forEach((group) => {
+      group.hidden = filter !== "all" && group.dataset.researchGroup !== filter;
+    });
 
     let visibleCount = 0;
     grid.querySelectorAll(".paper-card").forEach((card) => {

@@ -34,7 +34,6 @@ function categoryLabel(category) {
     accepted: "Accepted",
     books: "Books and reports",
     working: "Working papers",
-    wip: "Work in progress",
   };
   return labels[category] || category;
 }
@@ -241,7 +240,7 @@ function staticVisual(item) {
   return visuals[item.visual?.type] || visuals.audit;
 }
 
-function paperCard(item, compact = false) {
+function paperCard(item, compact = false, heading = 'h3') {
   const title = escapeHtml(item.title);
   const dateMarkup = ["working", "accepted"].includes(item.category)
     ? ""
@@ -250,7 +249,7 @@ function paperCard(item, compact = false) {
     ? `<p class="paper-doi">DOI: <a href="${escapeHtml(item.doi)}" target="_blank" rel="noreferrer">${escapeHtml(doiValue(item.doi))}</a></p>`
     : "";
   const badgeMarkup = item.badge ? `<span class="paper-badge">${escapeHtml(item.badge)}</span>` : "";
-  const insightMarkup = compact ? "" : `<p class="paper-insight">${escapeHtml(item.insight)}</p>`;
+  const insightMarkup = compact || !item.insight ? "" : `<p class="paper-insight">${escapeHtml(item.insight)}</p>`;
   const venueMarkup = isRedundantVenue(item)
     ? ""
     : `<p class="paper-venue">${escapeHtml(item.venue)}</p>`;
@@ -264,7 +263,7 @@ function paperCard(item, compact = false) {
                 <span>${escapeHtml(categoryLabel(item.category))}</span>
                 ${dateMarkup}
               </div>
-              <h3><a class="paper-title-link" href="${escapeHtml(pagePath(item))}">${title}</a></h3>
+              <${heading}><a class="paper-title-link" href="${escapeHtml(pagePath(item))}">${title}</a></${heading}>
               ${badgeMarkup}
               <p class="paper-authors">${escapeHtml(item.authors)}</p>
               ${venueMarkup}
@@ -368,7 +367,7 @@ function citationMeta(item) {
     `<meta name="citation_title" content="${escapeHtml(item.title)}">`,
     ...authors.map((author) => `<meta name="citation_author" content="${escapeHtml(author)}">`),
     `<meta name="citation_language" content="en">`,
-    `<meta name="citation_abstract_html_url" content="${SITE_URL}${pagePath(item)}">`,
+    ...(item.abstract ? [`<meta name="citation_abstract_html_url" content="${SITE_URL}${pagePath(item)}">`] : []),
   ];
   if (!["working", "accepted"].includes(item.category)) {
     lines.splice(1 + authors.length, 0, `<meta name="citation_publication_date" content="${escapeHtml(item.year)}">`);
@@ -396,7 +395,7 @@ function articleJsonLd(item) {
     "@id": `${SITE_URL}${pagePath(item)}#article`,
     name: item.title,
     headline: item.title,
-    description: item.summary,
+    description: item.detailSummary || item.summary,
     ...(item.omitAuthorMetadata || item.partialAuthorList ? {} : { author: authorObjects(item).slice(0, 10) }),
     ...(["working", "accepted"].includes(item.category) ? {} : { datePublished: item.year }),
     isPartOf: item.venue,
@@ -415,7 +414,7 @@ function header(active = "research") {
           <span class="brand-mark">JPA</span>
           <span class="brand-text">
             <span class="brand-name">Juan P. Aparicio</span>
-            <span class="brand-role">Economist &middot; 2026–27 academic job market</span>
+            <span class="brand-role">Economist &amp; researcher</span>
           </span>
         </a>
         <nav class="site-nav" aria-label="Primary navigation">
@@ -498,6 +497,8 @@ function ogImage(item) {
 }
 
 function paperPage(item) {
+  const headlineMetadata = item.detailSummary || item.summary;
+  const abstractOrSummary = item.abstract || item.detailSummary || item.brief || item.summary;
   const pageUrl = `${SITE_URL}${pagePath(item)}`;
   const og = ogImage(item);
   const links = linkList(item.links, item);
@@ -509,7 +510,7 @@ function paperPage(item) {
   const titleClass = item.title.length > 82 ? ' class="long-title"' : "";
   const eyebrowDate = ["working", "accepted"].includes(item.category) ? "" : ` | ${escapeHtml(item.version || item.year)}`;
   const dateDetails = ["working", "accepted"].includes(item.category)
-    ? ""
+    ? (item.version ? `<div><dt>Version</dt><dd>${escapeHtml(item.version)}</dd></div>` : "")
     : `<div><dt>Year</dt><dd>${escapeHtml(item.year)}</dd></div>
             ${item.version ? `<div><dt>Version</dt><dd>${escapeHtml(item.version)}</dd></div>` : ""}`;
   const venueDetails = isRedundantVenue(item)
@@ -522,18 +523,18 @@ function paperPage(item) {
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
     <title>${escapeHtml(item.title)} | Juan P. Aparicio</title>
-    <meta name="description" content="${escapeHtml(item.summary)}">
+    <meta name="description" content="${escapeHtml(headlineMetadata)}">
     <link rel="canonical" href="${pageUrl}">
     <meta property="og:site_name" content="Juan P. Aparicio">
     <meta property="og:title" content="${escapeHtml(item.title)}">
-    <meta property="og:description" content="${escapeHtml(item.summary)}">
+    <meta property="og:description" content="${escapeHtml(headlineMetadata)}">
     <meta property="og:type" content="article">
     <meta property="og:url" content="${pageUrl}">
     <meta property="og:image" content="${SITE_URL}${og.url}">
     <meta property="og:image:alt" content="${escapeHtml(og.alt)}">
     <meta name="twitter:card" content="summary_large_image">
     <meta name="twitter:title" content="${escapeHtml(item.title)}">
-    <meta name="twitter:description" content="${escapeHtml(item.summary)}">
+    <meta name="twitter:description" content="${escapeHtml(headlineMetadata)}">
     <meta name="twitter:image" content="${SITE_URL}${og.url}">
     ${citationMeta(item)}
     <link rel="icon" href="/favicon.svg" type="image/svg+xml">
@@ -548,7 +549,7 @@ ${header("research")}
       <section class="page-hero">
         <div class="eyebrow">${escapeHtml(item.badge || categoryLabel(item.category))}${eyebrowDate}</div>
         <h1${titleClass}>${escapeHtml(item.title)}</h1>
-        <p>${escapeHtml(item.summary)}</p>
+        <p class="paper-byline">${escapeHtml(authorLine(item))}</p>
         <div class="hero-actions">
           ${heroLinks}
           <a class="button secondary" href="/research.html">Back to research</a>
@@ -557,16 +558,15 @@ ${header("research")}
 
       <section class="section paper-detail" aria-labelledby="paper-detail-heading">
         <div class="paper-detail-main">
-          <div class="paper-detail-abstract reveal is-visible">
+          <section class="paper-detail-abstract reveal is-visible" aria-labelledby="paper-detail-heading">
+            <h2 id="paper-detail-heading">${item.abstract ? "Abstract" : "Summary"}</h2>
+            <p>${escapeHtml(abstractOrSummary)}</p>
+          </section>
+          ${item.abstract && item.brief ? `<div class="paper-detail-abstract reveal is-visible">
             <div class="section-label">Research brief</div>
-            <h2 id="paper-detail-heading">Question and contribution.</h2>
+            <h2>Question and contribution.</h2>
             ${badge}
-            ${item.brief ? `<p>${escapeHtml(item.brief)}</p>` : `<p>${escapeHtml(item.insight)}</p>`}
-          </div>
-          ${item.abstract ? `<div class="paper-detail-abstract reveal is-visible">
-            <div class="section-label">Paper</div>
-            <h2>Abstract.</h2>
-            <p>${escapeHtml(item.abstract)}</p>
+            <p>${escapeHtml(item.brief)}</p>
           </div>` : ""}
           ${videoEmbed(item)}
           <div class="paper-detail-abstract reveal is-visible">
@@ -640,7 +640,21 @@ const featuredItems = items
   .sort((a, b) => (b.sortRank || 0) - (a.sortRank || 0))
   .slice(0, 4);
 replaceGeneratedBlock("index.html", "featured-research", featuredItems.map((item) => paperCard(item, true)).join("\n"));
-replaceGeneratedBlock("research.html", "all-research", items.map((item) => paperCard(item, false)).join("\n"));
+const researchGroups = [
+  ["published", "Publications"],
+  ["accepted", "Accepted papers"],
+  ["working", "Working papers"],
+  ["books", "Books and reports"],
+];
+const groupedCards = researchGroups.map(([category, title]) => {
+  const cards = items.filter((item) => item.category === category);
+  if (!cards.length) return "";
+  return `<section class="research-group" data-research-group="${category}" aria-labelledby="research-${category}">
+            <h3 class="research-group-title" id="research-${category}">${escapeHtml(title)}</h3>
+            ${cards.map((item) => paperCard(item, false, "h4")).join("\n")}
+          </section>`;
+}).join("\n");
+replaceGeneratedBlock("research.html", "all-research", groupedCards);
 replaceResearchJsonLd(items);
 writePaperPages(items);
 writeSitemap(items);

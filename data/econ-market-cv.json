@@ -1,44 +1,20 @@
 {
   "name": "Juan P. Aparicio",
-  "document_title": "Economics Job Market CV",
-  "updated": "November 2026",
+  "document_title": "Curriculum Vitae",
+  "updated": "December 2026",
   "include_technical": false,
   "contact": {
     "email": "juposada93@gmail.com",
-    "phone": "+57 313 622 6299",
-    "location": "Medellín, Colombia",
     "website": "https://www.posadaaparicio.com",
     "scholar": "https://scholar.google.com/citations?user=ap4duGUAAAAJ&hl=en",
     "orcid": "https://orcid.org/0000-0001-5887-2440"
   },
-  "academic_appointments": [
-    {
-      "dates": "May 2024 - Nov 2026",
-      "title": "Research Scientist",
-      "institution": "Institute for Replication, University of Ottawa, Ottawa, Canada"
-    },
-    {
-      "dates": "May 2026",
-      "title": "Visiting Scholar",
-      "institution": "Centre for the Study of Existential Risk, University of Cambridge, Cambridge, United Kingdom"
-    },
-    {
-      "dates": "Dec 2025",
-      "title": "Visiting Scholar",
-      "institution": "Victoria University of Wellington, Wellington, New Zealand"
-    },
-    {
-      "dates": "2022-2023",
-      "title": "Postdoctoral Researcher",
-      "institution": "Universidad EAFIT, Medellín, Colombia"
-    }
-  ],
   "education": [
     {
       "dates": "2022",
       "degree": "Ph.D. in Economics",
       "institution": "The University of Western Australia, Perth, Australia",
-      "details": "Dissertation: Essays on the Political Economy of the Colombian Conflict. Advisers: Michael Jetter and Christopher Parsons. Board of the Graduate Research School Dean's List, Honourable Mention, 2023."
+      "details": "Advisers: Michael Jetter and Christopher Parsons. Board of the Graduate Research School Dean's List, Honourable Mention, 2023."
     },
     {
       "dates": "2018",
@@ -56,13 +32,6 @@
     "research_interests": "Political Economy; Development Economics; Applied Microeconomics; Conflict and Peacebuilding; Media and Information; Economics of Science and Artificial Intelligence",
     "teaching_interests": "Microeconomics; Applied Econometrics; Development Economics; Political Economy; Macroeconomics"
   },
-  "job_market_paper": {
-    "title": "Peacefully demobilizing rebels: Identities, emotional cues and the FARC",
-    "url": "https://www.posadaaparicio.com/assets/docs/Juan_Aparicio_Job_Market_Paper.pdf",
-    "coauthors": "with Michael Jetter and Christopher Parsons",
-    "status": "Revise and resubmit at European Economic Review",
-    "abstract": "In the early 2000s, the Colombian government broadcast radio messages during national-team football matches encouraging FARC combatants to demobilize. We combine match dates and kick-off times with spatial and temporal variation in rain-induced radio reception in a municipality-day panel covering 2003-2016. Family-oriented messages induced more than 1,000 demobilizations, while appeals to national unity had no detectable effect. Persuasion was strongest following unexpected losses, when negative emotional cues made family identity more salient. A model combining identity salience and emotional state, together with tests using holidays and local climatic anomalies, supports this mechanism. The results show that the effectiveness of persuasion depends on the interaction between message content, identity, and emotional context."
-  },
   "publications": [
     {
       "title": "AI-assisted teams outperform AI-led teams but not human-only teams in assessing research reproducibility in quantitative social science",
@@ -77,12 +46,6 @@
       "venue": "The Economic Journal, 2026"
     },
     {
-      "title": "A Comment on 'Delivering Remote Learning Using a Low-Tech Solution: Evidence from a Randomized Controlled Trial in Bangladesh'",
-      "url": "https://ideas.repec.org/p/zbw/i4rdps/241.html",
-      "authors": "Lenka Fiala, Jack Fitzgerald, Essi Kujansuu, Derek Mikola, David Valenta, Juan P. Aparicio, Michael Wiebe, Matthew D. Webb, and Abel Brodeur",
-      "venue": "Accepted at Journal of Political Economy Microeconomics; I4R Discussion Paper No. 241"
-    },
-    {
       "title": "Captivating news: Media attention and FARC kidnappings",
       "url": "https://doi.org/10.1016/j.jebo.2022.07.029",
       "authors": "with Michael Jetter",
@@ -93,14 +56,26 @@
       "url": "https://doi.org/10.12804/revistas.urosario.edu.co/economia/a.5624",
       "authors": "with John J. García Rendón",
       "venue": "Revista de Economía del Rosario, 19(2), 175-199, 2017"
+    },
+    {
+      "title": "A Comment on 'Delivering Remote Learning Using a Low-Tech Solution: Evidence from a Randomized Controlled Trial in Bangladesh'",
+      "url": "https://doi.org/10.1086/745316",
+      "authors": "Lenka Fiala, Jack Fitzgerald, Essi Kujansuu, Derek Mikola, David Valenta, Juan P. Aparicio, Michael Wiebe, Matthew D. Webb, and Abel Brodeur",
+      "venue": "Journal of Political Economy Microeconomics, Just Accepted; I4R Discussion Paper No. 241"
     }
   ],
   "working_papers": [
     {
+      "title": "Peacefully demobilizing rebels: Identities, emotional cues and the FARC",
+      "url": "https://www.posadaaparicio.com/assets/docs/Juan_Aparicio_Job_Market_Paper.pdf",
+      "coauthors": "with Michael Jetter and Christopher Parsons",
+      "status": "R&R at European Economic Review"
+    },
+    {
       "title": "Hiding the Children: Strategic Concealment of Child Soldiers in Colombia’s Paramilitary Demobilization",
       "url": "https://www.posadaaparicio.com/assets/docs/Aparicio_Hiding_the_Children.pdf",
       "authors": "Juan P. Aparicio",
-      "status": "Under journal review",
+      "status": "Working paper",
       "summary": "Documents a sharp deficit in children recorded at commander-run AUC demobilization ceremonies relative to individual exits, consistent with strategic concealment under child-recruitment liability.",
       "show_summary_on_cv": false
     },
@@ -116,8 +91,20 @@
       "title": "You Speak, We Shoot: On the Unintended Consequences of Community Radios on Colombia's Violent Conflict",
       "url": "https://www.posadaaparicio.com/assets/docs/Aparicio_Canavire-Bacarreza_Neumayer_Community_Radios.pdf",
       "authors": "with Gustavo Canavire-Bacarreza and Eric Neumayer",
-      "status": "Revise and resubmit at Journal of Peace Research",
+      "status": "Under review",
       "summary": "Community-radio entry was associated with increased killings by right-wing paramilitaries but not by the FARC, illustrating how participatory media can disrupt territorial power.",
+      "show_summary_on_cv": false
+    },
+    {
+      "title": "No Way Out: Violence at Home, Violence en Route, and the Suppression of Afghan Migration",
+      "authors": "with Christopher Parsons and Melissa Siegel",
+      "status": "Working paper",
+      "show_summary_on_cv": false
+    },
+    {
+      "title": "The Entry Margin: How Polarization Advances When Elections Stop Selecting Extremists",
+      "authors": "with Thomas Favory",
+      "status": "Working paper",
       "show_summary_on_cv": false
     },
     {
@@ -136,16 +123,10 @@
       "show_summary_on_cv": false
     },
     {
-      "title": "No Way Out: Violence at Home, Violence en Route, and the Suppression of Afghan Migration",
-      "authors": "with Christopher Parsons and Melissa Siegel",
-      "status": "Working paper",
-      "show_summary_on_cv": false
-    },
-    {
       "title": "Generative AI boosts productivity across the expertise ladder",
       "url": "https://www.rwi-essen.de/i4r-discussion-paper-series/1/generative-ai-boosts-productivity-across-the-expertise-26112601",
       "authors": "with David Valenta, Derek Mikola, Lenka Fiala, Ghina Abdul Baki, Luna Fazio, Bruno Barbarioli, et al",
-      "status": "I4R Discussion Paper No. 349 (2026); submitted to PNAS",
+      "status": "I4R Discussion Paper No. 349 (2026); CESifo Working Paper No. 13138",
       "show_summary_on_cv": false
     },
     {
@@ -156,16 +137,10 @@
       "show_summary_on_cv": false
     },
     {
-      "title": "The Entry Margin: How Polarization Advances When Elections Stop Selecting Extremists",
-      "authors": "with Thomas Favory",
-      "status": "Working paper",
-      "show_summary_on_cv": false
-    },
-    {
-      "title": "The Reproducibility and Robustness of Economics and Political Science by Method and Field",
-      "authors": "with Abel Brodeur, Derek Mikola, Nikolai Cook, Lenka Fiala, Ghina Abdul Baki, et al",
-      "status": "Manuscript in preparation; restricted-circulation draft",
-      "summary": "Coordinates more than 1,000 researchers and 15,000 reanalyses of 248 economics and political-science studies to compare reproducibility and robustness across methods and fields.",
+      "title": "Reproducibility, Robustness, and Randomization: Evidence from 274 Social Science Articles",
+      "url": "https://ideas.repec.org/p/zbw/i4rdps/364.html",
+      "authors": "with Nikolai Cook, Derek Mikola, Lenka Fiala, Ghina Abdul Baki, and Abel Brodeur",
+      "status": "I4R Discussion Paper No. 364",
       "show_summary_on_cv": false
     },
     {
@@ -176,9 +151,6 @@
       "summary": "An I4R collaboration with Psychological Science used 67 teams to examine the computational reproducibility of 64 articles.",
       "show_summary_on_cv": false
     }
-  ],
-  "work_in_progress": [
-    "Preaching Change: The Effect of Evangelical Churches on Crime in Colombian Cities (with Thomas Lloyd and María Medellín Esguerra)"
   ],
   "grants_and_awards": [
     {
@@ -202,6 +174,7 @@
     }
   ],
   "presentations": [
+    "Seminar on Policy and Development, Universidad EAFIT (2026): Hiding the Children",
     "International Economic Association World Congress; European Economic Association - Econometric Society European Meeting (EEA-ESEM); Bolivian Conference on Development Economics.",
     "Behavioral Insights in Development and Peacebuilding; LAFT America.",
     "Invited seminars: Universidad de los Andes, Bogotá, Colombia; Universidad del Rosario, Bogotá, Colombia; Curtin University, Perth, Australia; Monash University, Melbourne, Australia; The University of Western Australia, Perth, Australia."
@@ -245,37 +218,6 @@
       "details": "Student evaluation: 4.7/5."
     }
   ],
-  "professional_experience": [
-    {
-      "dates": "Nov 2026-present",
-      "title": "AI and Data Engineer",
-      "institution": "Refine"
-    },
-    {
-      "dates": "2026",
-      "title": "Consultant",
-      "institution": "Pareto",
-      "details": "Economics expertise for confidential LLM training and evaluation, including task design and assessment in economic reasoning and research evaluation."
-    },
-    {
-      "dates": "2024-present",
-      "title": "Senior Economic Fellow",
-      "institution": "CivicScience, Pittsburgh, USA",
-      "details": "Part-time adviser on survey-based demand forecasting."
-    },
-    {
-      "dates": "2022-2024",
-      "title": "Senior Data Scientist & Economist",
-      "institution": "CivicScience, Pittsburgh, USA",
-      "details": "Developed real-time survey-based demand-forecasting applications for major clients; the work became a product line."
-    },
-    {
-      "dates": "2021-2022",
-      "title": "Senior Consultant",
-      "institution": "Universidad EAFIT, Medellín, Colombia",
-      "details": "Led a national policy engagement on illicit liquor and tobacco markets for Colombia's Federación Nacional de Departamentos."
-    }
-  ],
   "policy_report": {
     "title": "Anti-Smuggling and Organized Crime Strategies [Estrategias anticontrabando y crimen organizado]",
     "url": "https://www.programaanticontrabando.com.co/pdfs/Estrategias%20anticontrabando%20y%20crimen%20organizado.pdf",
@@ -290,38 +232,46 @@
     "software": "R; Python; Stata; SQL; Git/GitHub; LaTeX",
     "languages": "Spanish (native); English (fluent); French and Portuguese (basic)"
   },
-  "references": [
+  "profile": "Applied microeconomist and AI and Data Engineer at Refine. Research in political economy, development economics, and research credibility.",
+  "experience": [
     {
-      "name": "Michael Jetter",
-      "title": "Associate Professor, Economics",
-      "institution": "The University of Western Australia, Perth, Australia",
-      "short_title": "Associate Professor",
-      "short_institution": "UWA Business School, Perth, Australia",
-      "email": "michael.jetter@uwa.edu.au"
+      "dates": "2026-present",
+      "title": "AI and Data Engineer",
+      "institution": "Refine"
     },
     {
-      "name": "Christopher Parsons",
-      "title": "Associate Professor, Economics",
-      "institution": "The University of Western Australia, Perth, Australia",
-      "short_title": "Associate Professor",
-      "short_institution": "UWA Business School, Perth, Australia",
-      "email": "christopher.parsons@uwa.edu.au"
+      "dates": "2024 - 2026",
+      "title": "Research Scientist",
+      "institution": "Institute for Replication, University of Ottawa, Ottawa, Canada"
     },
     {
-      "name": "Gustavo Canavire-Bacarreza",
-      "title": "Senior Economist, Poverty and Equity Global Practice",
-      "institution": "World Bank, Washington, DC, USA",
-      "short_title": "Senior Economist",
-      "short_institution": "World Bank, Washington, DC, USA",
-      "email": "gcanavire@worldbank.org"
+      "dates": "2022-2024",
+      "title": "Senior Data Scientist & Economist",
+      "institution": "CivicScience, Pittsburgh, USA",
+      "details": ""
     },
     {
-      "name": "Abel Brodeur",
-      "title": "Full Professor, Department of Economics",
-      "institution": "University of Ottawa, Ottawa, Canada",
-      "short_title": "Full Professor",
-      "short_institution": "University of Ottawa, Ottawa, Canada",
-      "email": "abrodeur@uottawa.ca"
+      "dates": "2021–2023",
+      "title": "Universidad EAFIT",
+      "details": "Senior Consultant (2021–2022); Postdoctoral Researcher (2022–2023)."
+    }
+  ],
+  "additional_professional_activities": [
+    {
+      "dates": "2026",
+      "title": "Visiting Fellow",
+      "institution": "Centre for the Study of Existential Risk, University of Cambridge"
+    },
+    {
+      "dates": "2026",
+      "title": "Consultant",
+      "institution": "Pareto"
+    },
+    {
+      "dates": "2025",
+      "title": "Visiting Scholar",
+      "institution": "School of Economics and Finance, Te Herenga Waka—Victoria University of Wellington",
+      "details": ""
     }
   ]
 }

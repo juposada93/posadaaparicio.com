@@ -1,6 +1,6 @@
 # Deprecated public CV source
 
-The economics job-market CV is the only maintained academic CV.
+The public CV is generated from the sanitized source below.
 
 - Source: `data/econ-market-cv.json`
 - Builder: `tools/build_econ_market_cv.py`
