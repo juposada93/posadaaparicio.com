@@ -140,14 +140,9 @@ def main() -> None:
     if canonical_text.read_text(encoding="utf-8") != legacy_text.read_text(encoding="utf-8"):
         errors.append("legacy text CV alias differs from the canonical CV")
 
-    required_phrases = {
-        ROOT / "index.html": "Featured research",
-        ROOT / "research.html": "Featured research",
-        ROOT / "papers/demobilizing-rebels.html": "Featured research",
-    }
-    for page, phrase in required_phrases.items():
-        if phrase not in page.read_text(encoding="utf-8"):
-            errors.append(f"{page.relative_to(ROOT)}: missing required label {phrase!r}")
+    for target in [ROOT / "research.html", ROOT / "papers/demobilizing-rebels.html"]:
+        if "/assets/docs/Juan_Aparicio_Job_Market_Paper.pdf" not in target.read_text(encoding="utf-8"):
+            errors.append(f"{target.relative_to(ROOT)}: missing legacy working-paper PDF URL")
 
     cv_data = json.loads((ROOT / "data/econ-market-cv.json").read_text(encoding="utf-8"))
     cv_html = ROOT / "cv.html"
@@ -156,11 +151,10 @@ def main() -> None:
         errors.append("cv.html: freshness label differs from canonical CV data")
     normalized_cv_text = normalized_text(cv_text)
     cv_research_titles = [
-        cv_data["job_market_paper"]["title"],
         *(item["title"] for item in cv_data["publications"]),
         *(item["title"] for item in cv_data["working_papers"]),
         *(item["title"] for item in cv_data.get("other_research", [])),
-        *(item.split(" (with ", 1)[0] for item in cv_data["work_in_progress"]),
+        *(item.split(" (with ", 1)[0] for item in cv_data.get("work_in_progress", [])),
     ]
     for title in cv_research_titles:
         if normalized_text(title) not in normalized_cv_text:
@@ -206,6 +200,43 @@ def main() -> None:
                     errors.append(
                         f"{page.relative_to(ROOT)}: exposes a working-paper date in {location}"
                     )
+
+    # Check the rendered catalogue and each linked paper, not just data items.
+    catalogue = (ROOT / "research.html").read_text(encoding="utf-8")
+    cards = re.findall(r'<article class="paper-card[^>]*>(.*?)</article>', catalogue, re.DOTALL)
+    detail_paths: set[str] = set()
+    for card in cards:
+        title = re.search(r'<a class="paper-title-link" href="(/papers/[^"]+)">(.*?)</a>', card)
+        status = re.search(r'<p class="paper-status">(.+?)</p>', card)
+        if not title or not status:
+            errors.append("research.html: incomplete title or status in catalogue card")
+            continue
+        href, label = title.groups()
+        if href in detail_paths:
+            errors.append(f"research.html: duplicate catalogue entry {href}")
+        detail_paths.add(href)
+        target = ROOT / href.lstrip("/")
+        if not target.is_file():
+            continue  # generic link validation reports missing local files
+        detail = target.read_text(encoding="utf-8")
+        if not re.search(r'<h1(?: [^>]*)?>' + re.escape(label) + r'</h1>', detail):
+            errors.append(f"{href}: title differs from catalogue card")
+        if f"<dt>Status</dt><dd>{status.group(1)}</dd>" not in detail:
+            errors.append(f"{href}: status differs from catalogue card")
+        if not re.search(r'<p class="paper-byline">[^<]+</p>', detail):
+            errors.append(f"{href}: missing byline")
+        if not re.search(r'<h2 id="paper-detail-heading">(?:Abstract|Summary)</h2>\s*<p>[^<]+</p>', detail):
+            errors.append(f"{href}: missing Abstract or Summary")
+        if not set(re.findall(r'<a class="paper-link" href="([^"]+)"', card)) <= set(
+            re.findall(r'<a [^>]*href="([^"]+)"', detail)
+        ):
+            errors.append(f"{href}: one or more catalogue source links missing from detail page")
+    generated_details = {
+        "/" + page.relative_to(ROOT).as_posix() for page in (ROOT / "papers").glob("*.html")
+        if 'data-research-category=' in page.read_text(encoding="utf-8")
+    }
+    if generated_details != detail_paths:
+        errors.append("research.html: catalogue and generated paper routes differ")
 
     hiding_page = ROOT / "papers/hiding-the-children.html"
     if "No bunching appears at 18-19." not in parsed[hiding_page.resolve()].visible_text:

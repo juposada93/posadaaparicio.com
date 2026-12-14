@@ -47,8 +47,7 @@ function categoryLabel(category) {
     published: "Published",
     accepted: "Accepted",
     books: "Books and reports",
-    working: "Working papers",
-    wip: "Work in progress"
+    working: "Working papers"
   };
 
   return labels[category] || category;
@@ -92,7 +91,7 @@ function paperCard(item, compact = false) {
         ${statusMarkup}
         ${doiMarkup}
         <p>${escapeHtml(item.summary)}</p>
-        ${compact ? "" : `<p class="paper-insight">${escapeHtml(item.insight)}</p>`}
+        ${compact || !item.insight ? "" : `<p class="paper-insight">${escapeHtml(item.insight)}</p>`}
         <div class="tag-row">${tags(item.themes)}</div>
         <div class="paper-links">${linkList(item.links)}</div>
       </div>

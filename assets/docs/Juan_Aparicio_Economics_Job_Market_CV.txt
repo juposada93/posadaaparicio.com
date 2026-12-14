@@ -1,20 +1,28 @@
 Juan P. Aparicio
-Economics Job Market CV
-Updated November 2026
-Medellín, Colombia | +57 313 622 6299 | juposada93@gmail.com
+Curriculum Vitae
+Updated December 2026
+juposada93@gmail.com
+Applied microeconomist and AI and Data Engineer at Refine. Research in political economy, development economics, and research credibility.
 https://www.posadaaparicio.com | https://scholar.google.com/citations?user=ap4duGUAAAAJ&hl=en | https://orcid.org/0000-0001-5887-2440
 
-ACADEMIC APPOINTMENTS
+EXPERIENCE
 
-May 2024 - Nov 2026 | Research Scientist, Institute for Replication, University of Ottawa, Ottawa, Canada
-May 2026 | Visiting Scholar, Centre for the Study of Existential Risk, University of Cambridge, Cambridge, United Kingdom
-Dec 2025 | Visiting Scholar, Victoria University of Wellington, Wellington, New Zealand
-2022-2023 | Postdoctoral Researcher, Universidad EAFIT, Medellín, Colombia
+2026-present | AI and Data Engineer, Refine
+2024 - 2026 | Research Scientist, Institute for Replication, University of Ottawa, Ottawa, Canada
+2022-2024 | Senior Data Scientist & Economist, CivicScience, Pittsburgh, USA
+2021–2023 | Universidad EAFIT
+Senior Consultant (2021–2022); Postdoctoral Researcher (2022–2023).
+
+ADDITIONAL PROFESSIONAL ACTIVITIES
+
+2026 | Visiting Fellow, Centre for the Study of Existential Risk, University of Cambridge
+2026 | Consultant, Pareto
+2025 | Visiting Scholar, School of Economics and Finance, Te Herenga Waka—Victoria University of Wellington
 
 EDUCATION
 
 2022 | Ph.D. in Economics, The University of Western Australia, Perth, Australia
-Dissertation: Essays on the Political Economy of the Colombian Conflict. Advisers: Michael Jetter and Christopher Parsons. Board of the Graduate Research School Dean's List, Honourable Mention, 2023.
+Advisers: Michael Jetter and Christopher Parsons. Board of the Graduate Research School Dean's List, Honourable Mention, 2023.
 2018 | M.Sc. in Economics, Université catholique de Louvain, Louvain-la-Neuve, Belgium
 2016 | B.S. in Economics, Universidad EAFIT, Medellín, Colombia
 Graduated with honors; laureate thesis.
@@ -23,36 +31,6 @@ RESEARCH AND TEACHING INTERESTS
 
 Research interests: Political Economy; Development Economics; Applied Microeconomics; Conflict and Peacebuilding; Media and Information; Economics of Science and Artificial Intelligence
 Teaching interests: Microeconomics; Applied Econometrics; Development Economics; Political Economy; Macroeconomics
-
-REFERENCES
-
-Michael Jetter
-Associate Professor, Economics
-The University of Western Australia, Perth, Australia
-michael.jetter@uwa.edu.au
-
-Christopher Parsons
-Associate Professor, Economics
-The University of Western Australia, Perth, Australia
-christopher.parsons@uwa.edu.au
-
-Gustavo Canavire-Bacarreza
-Senior Economist, Poverty and Equity Global Practice
-World Bank, Washington, DC, USA
-gcanavire@worldbank.org
-
-Abel Brodeur
-Full Professor, Department of Economics
-University of Ottawa, Ottawa, Canada
-abrodeur@uottawa.ca
-
-JOB MARKET PAPER
-
-Peacefully demobilizing rebels: Identities, emotional cues and the FARC
-with Michael Jetter and Christopher Parsons
-Revise and resubmit at European Economic Review
-https://www.posadaaparicio.com/assets/docs/Juan_Aparicio_Job_Market_Paper.pdf
-Abstract: In the early 2000s, the Colombian government broadcast radio messages during national-team football matches encouraging FARC combatants to demobilize. We combine match dates and kick-off times with spatial and temporal variation in rain-induced radio reception in a municipality-day panel covering 2003-2016. Family-oriented messages induced more than 1,000 demobilizations, while appeals to national unity had no detectable effect. Persuasion was strongest following unexpected losses, when negative emotional cues made family identity more salient. A model combining identity salience and emotional state, together with tests using holidays and local climatic anomalies, supports this mechanism. The results show that the effectiveness of persuasion depends on the interaction between message content, identity, and emotional context.
 
 PUBLICATIONS
 
@@ -64,10 +42,6 @@ Comment on 'Telementoring and Homeschooling during School Closures: A Randomized
 with Nikolai Cook, Derek Mikola, Ole Rogeberg, David Valenta, Michael Wiebe, Carl Bonander, and Abel Brodeur. The Economic Journal, 2026.
 https://doi.org/10.1093/ej/ueag040
 
-A Comment on 'Delivering Remote Learning Using a Low-Tech Solution: Evidence from a Randomized Controlled Trial in Bangladesh'
-Lenka Fiala, Jack Fitzgerald, Essi Kujansuu, Derek Mikola, David Valenta, Juan P. Aparicio, Michael Wiebe, Matthew D. Webb, and Abel Brodeur. Accepted at Journal of Political Economy Microeconomics; I4R Discussion Paper No. 241.
-https://ideas.repec.org/p/zbw/i4rdps/241.html
-
 Captivating news: Media attention and FARC kidnappings
 with Michael Jetter. Journal of Economic Behavior & Organization, 202, 69-81, 2022.
 https://doi.org/10.1016/j.jebo.2022.07.029
@@ -76,14 +50,22 @@ Demanda de internet: el sector mayorista de telecomunicaciones colombiano [Inter
 with John J. García Rendón. Revista de Economía del Rosario, 19(2), 175-199, 2017.
 https://doi.org/10.12804/revistas.urosario.edu.co/economia/a.5624
 
+A Comment on 'Delivering Remote Learning Using a Low-Tech Solution: Evidence from a Randomized Controlled Trial in Bangladesh'
+Lenka Fiala, Jack Fitzgerald, Essi Kujansuu, Derek Mikola, David Valenta, Juan P. Aparicio, Michael Wiebe, Matthew D. Webb, and Abel Brodeur. Journal of Political Economy Microeconomics, Just Accepted; I4R Discussion Paper No. 241.
+https://doi.org/10.1086/745316
+
 Anti-Smuggling and Organized Crime Strategies [Estrategias anticontrabando y crimen organizado]
 Policy report. Universidad EAFIT, Medellín, Colombia, and Colombia's Federación Nacional de Departamentos, Bogotá, Colombia, 2022. Consulting engagement led by Juan P. Aparicio.
 https://www.programaanticontrabando.com.co/pdfs/Estrategias%20anticontrabando%20y%20crimen%20organizado.pdf
 
 WORKING PAPERS
 
+Peacefully demobilizing rebels: Identities, emotional cues and the FARC
+with Michael Jetter and Christopher Parsons. R&R at European Economic Review.
+https://www.posadaaparicio.com/assets/docs/Juan_Aparicio_Job_Market_Paper.pdf
+
 Hiding the Children: Strategic Concealment of Child Soldiers in Colombia’s Paramilitary Demobilization
-Juan P. Aparicio. Under journal review.
+Juan P. Aparicio. Working paper.
 https://www.posadaaparicio.com/assets/docs/Aparicio_Hiding_the_Children.pdf
 
 The Wrong Snowball: Reintegration Signals and Demobilization in Colombia
@@ -91,8 +73,14 @@ with Verónica Abril. Working paper.
 https://www.posadaaparicio.com/assets/docs/Aparicio_Abril_Wrong_Snowball.pdf
 
 You Speak, We Shoot: On the Unintended Consequences of Community Radios on Colombia's Violent Conflict
-with Gustavo Canavire-Bacarreza and Eric Neumayer. Revise and resubmit at Journal of Peace Research.
+with Gustavo Canavire-Bacarreza and Eric Neumayer. Under review.
 https://www.posadaaparicio.com/assets/docs/Aparicio_Canavire-Bacarreza_Neumayer_Community_Radios.pdf
+
+No Way Out: Violence at Home, Violence en Route, and the Suppression of Afghan Migration
+with Christopher Parsons and Melissa Siegel. Working paper.
+
+The Entry Margin: How Polarization Advances When Elections Stop Selecting Extremists
+with Thomas Favory. Working paper.
 
 Looks Expensive Until It Doesn't: The Timing of Pain-and-Palliative Care in Colombia
 with Diana Echavarria. Working paper.
@@ -101,29 +89,21 @@ https://www.posadaaparicio.com/assets/docs/Aparicio_Echavarria_Palliative_Care.p
 When the Aggregate Misleads: Food Delivery Couriers and Traffic Crashes in Colombia
 with Eric Neumayer. Working paper.
 
-No Way Out: Violence at Home, Violence en Route, and the Suppression of Afghan Migration
-with Christopher Parsons and Melissa Siegel. Working paper.
-
 Generative AI boosts productivity across the expertise ladder
-with David Valenta, Derek Mikola, Lenka Fiala, Ghina Abdul Baki, Luna Fazio, Bruno Barbarioli, et al. I4R Discussion Paper No. 349 (2026); submitted to PNAS.
+with David Valenta, Derek Mikola, Lenka Fiala, Ghina Abdul Baki, Luna Fazio, Bruno Barbarioli, et al. I4R Discussion Paper No. 349 (2026); CESifo Working Paper No. 13138.
 https://www.rwi-essen.de/i4r-discussion-paper-series/1/generative-ai-boosts-productivity-across-the-expertise-26112601
 
 Multi-agent Reproducibility Auditing with Verifiable Evidence
 Bruno Barbarioli, Juan Pablo Aparicio, Abel Brodeur, Ghina Abdul Baki, Luna Fazio, and David Valenta. SSRN preprint, 2026.
 https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7651342
 
-The Entry Margin: How Polarization Advances When Elections Stop Selecting Extremists
-with Thomas Favory. Working paper.
-
-The Reproducibility and Robustness of Economics and Political Science by Method and Field
-with Abel Brodeur, Derek Mikola, Nikolai Cook, Lenka Fiala, Ghina Abdul Baki, et al. Manuscript in preparation; restricted-circulation draft.
+Reproducibility, Robustness, and Randomization: Evidence from 274 Social Science Articles
+with Nikolai Cook, Derek Mikola, Lenka Fiala, Ghina Abdul Baki, and Abel Brodeur. I4R Discussion Paper No. 364.
+https://ideas.repec.org/p/zbw/i4rdps/364.html
 
 Mass Reproducibility in Psychological Science
 with Abel Brodeur, Ghina Abdul Baki, Luna Fazio, and collaborators. I4R Discussion Paper No. 326 (2026).
 https://hdl.handle.net/10419/344024
-
-Work in progress:
-- Preaching Change: The Effect of Evangelical Churches on Crime in Colombian Cities (with Thomas Lloyd and María Medellín Esguerra)
 
 GRANTS AND AWARDS
 
@@ -137,6 +117,7 @@ Selected | Australian Government RTP Scholarship; UWA Postgraduate Award and Top
 
 SELECTED PRESENTATIONS
 
+- Seminar on Policy and Development, Universidad EAFIT (2026): Hiding the Children
 - International Economic Association World Congress; European Economic Association - Econometric Society European Meeting (EEA-ESEM); Bolivian Conference on Development Economics.
 - Behavioral Insights in Development and Peacebuilding; LAFT America.
 - Invited seminars: Universidad de los Andes, Bogotá, Colombia; Universidad del Rosario, Bogotá, Colombia; Curtin University, Perth, Australia; Monash University, Melbourne, Australia; The University of Western Australia, Perth, Australia.
@@ -152,18 +133,6 @@ TEACHING EXPERIENCE
 Student evaluation: 4.8/5.
 2022 | Growth and Development, Universidad EAFIT, Medellín, Colombia
 Student evaluation: 4.7/5.
-
-OTHER PROFESSIONAL EXPERIENCE
-
-Nov 2026-present | AI and Data Engineer, Refine
-2026 | Consultant, Pareto
-Economics expertise for confidential LLM training and evaluation, including task design and assessment in economic reasoning and research evaluation.
-2024-present | Senior Economic Fellow, CivicScience, Pittsburgh, USA
-Part-time adviser on survey-based demand forecasting.
-2022-2024 | Senior Data Scientist & Economist, CivicScience, Pittsburgh, USA
-Developed real-time survey-based demand-forecasting applications for major clients; the work became a product line.
-2021-2022 | Senior Consultant, Universidad EAFIT, Medellín, Colombia
-Led a national policy engagement on illicit liquor and tobacco markets for Colombia's Federación Nacional de Departamentos.
 
 SERVICE AND SUPERVISION
 

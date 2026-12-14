@@ -24,6 +24,7 @@ window.JPA_RESEARCH = [
     "Courier strikes"
   ],
   "summary": "Studies food-delivery couriers and traffic crashes using city-level platform entry and detailed crash records in Colombian cities.",
+  "detailSummary": "The paper studies how food-delivery platforms affect traffic crashes in Colombian cities. It combines city-level platform entry with geocoded crash records and courier strikes, examining why citywide fatality estimates can miss localized risks around food outlets and meal times.",
   "insight": "Citywide fatality estimates can miss localized crash risks around restaurants, delivery destinations, and meal times.",
   "visual": {
     "type": "network",
@@ -66,6 +67,7 @@ window.JPA_RESEARCH = [
     "Human-AI collaboration"
   ],
   "summary": "Studies access to generative AI among 276 researchers who reproduced results, searched for errors, proposed robustness checks, and wrote referee reports.",
+  "detailSummary": "In a randomized research exercise with 276 participants, from undergraduates to senior academics, access to recent generative AI improved reproduction success, verified error detection, expert-approved robustness checks, and referee reports. Comparisons with the earlier exercise do not isolate changes in AI capability.",
   "insight": "AI assistance improved successful reproduction, discovery of verified errors, production of expert-approved robustness checks, and referee-report quality.",
   "visual": {
     "type": "network",
@@ -108,6 +110,7 @@ window.JPA_RESEARCH = [
     "Forecast elicitation"
   ],
   "summary": "Assesses computational reproducibility and robustness across 274 published economics and political science articles.",
+  "detailSummary": "A review of 274 economics and political science articles finds that reproducibility and robustness vary across fields and research designs. In this sample, estimates from randomized designs were more robust than those from quasi-experimental methods, while expert forecasts understated reproducibility.",
   "insight": "Robustness varies across fields and identification methods; in this sample, methods using randomization were more robust.",
   "visual": {
     "type": "audit",
@@ -153,6 +156,7 @@ window.JPA_RESEARCH = [
     "Human verification"
   ],
   "summary": "Proposes a multi-agent reproducibility audit protocol linking findings to source evidence, documented decisions, and human-verifiable checks.",
+  "detailSummary": "The authors propose a reproducibility audit in which multiple agents record their decisions and tie each finding to evidence. Human reviewers can retrace the checks and verify reported discrepancies.",
   "insight": "The protocol makes audit findings easier for a human reviewer to independently verify.",
   "visual": {
     "type": "codeAudit",
@@ -212,6 +216,7 @@ window.JPA_RESEARCH = [
     themes: ["Crime", "Policy", "Markets"],
     methods: ["Market diagnostics", "Institutional analysis", "Policy design"],
     summary: "Policy-facing analysis of illicit liquor and tobacco markets and organized-crime dynamics.",
+    detailSummary: "The book examines how informality, organized crime, taxation, and local enforcement shape illicit cigarette and liquor markets in Colombia. It combines quantitative and qualitative evidence with case studies in Antioquia and Bolívar to inform enforcement policy.",
     insight: "Combines market characterization with institutional constraints to inform enforcement strategy.",
     visual: { type: "network", accent: "#7b5f23", label: "Illicit market", metric: "Policy" },
     links: [
@@ -225,7 +230,6 @@ window.JPA_RESEARCH = [
     shortTitle: "Demobilizing Rebels",
     category: "working",
     sortRank: 120,
-    badge: "Featured research",
     status: "R&R at European Economic Review",
     year: "2023",
     version: "Revised July 2026",
@@ -233,20 +237,18 @@ window.JPA_RESEARCH = [
     authorsFull: ["Juan P. Aparicio", "Michael Jetter", "Christopher Parsons"],
     venue: "Working paper; earlier version: IZA Discussion Paper No. 16054",
     roleNote: "The project grew out of Chapters 3 and 4 of Juan P. Aparicio's doctoral dissertation.",
-    abstract: "In 2005, the Colombian government started airing messages during games of the national football team, urging FARC rebels to demobilize. We study the strategy's effectiveness using game dates, kick-off times, and spatial-temporal variation in rain-induced signal strength at the municipality-day level from 2003-2016. Findings suggest over 1,000 rebels demobilized after games that aired family-themed, but not national-unity-themed, messages. Demobilizations spiked particularly after unexpected losses. We then model a rebel's decision by combining identity salience with the persuasive power of transient emotional states, and corroborate the model's predictions using family-specific holidays and unusually cold local weather.",
     themes: ["Conflict", "Identity", "Behavioral"],
     methods: ["Rain-induced signal variation", "Daily panel data", "Theoretical model"],
-    summary: "Radio messages aired during national-team football matches persuaded FARC fighters to demobilize: family-themed appeals brought home more than 1,000 rebels, while national-unity appeals did not.",
-    insight: "Persuasion worked when identity and emotional cues aligned — messages landed hardest right after unexpected losses.",
-    brief: "Can a government talk rebels into coming home? Colombia broadcast demobilization appeals during national-team football matches. Using game dates, kick-off times, and rain-induced variation in radio signal strength over 2003-2016, we estimate that family-themed messages persuaded more than 1,000 FARC fighters to demobilize, while national-unity messages had no detectable effect. Messages were most persuasive when heard during unexpected losses, when family ties were front of mind — a mechanism we formalize in a model of identity and emotions and validate using family-specific holidays and local climate anomalies.",
-    visual: { type: "signal", accent: "#2f6f5e", label: "Signal x emotion", metric: "1,000+" },
+    summary: "A working paper by Juan P. Aparicio, Michael Jetter, and Christopher Parsons.",
+    detailSummary: "The paper examines whether radio appeals aired during Colombia’s national-team football matches led FARC members to demobilize. The authors compare family-oriented and national-unity messages using differences in match timing and rain-related radio reception. They find that family-oriented appeals increased demobilization, while appeals to national unity had no detectable effect.",
+    visual: { type: "signal", accent: "#2f6f5e", label: "Signal × emotion", metric: "" },
     video: "https://www.youtube.com/watch?v=cx1D6QZw8yk",
     links: [
       { label: "Download current paper (PDF)", url: "/assets/docs/Juan_Aparicio_Job_Market_Paper.pdf" },
       { label: "Earlier IZA version", url: "https://www.iza.org/publications/dp/16054/peacefully-demobilizing-rebels-identity-emotional-cues-and-the-farc" },
       { label: "Video presentation", url: "https://www.youtube.com/watch?v=cx1D6QZw8yk" }
     ],
-    featured: true
+    featured: false
   },
   {
     id: "hiding-the-children",
@@ -629,7 +631,7 @@ window.JPA_RESEARCH = [
     shortTitle: "Psychological Science Reproducibility",
     category: "working",
     sortRank: 100,
-    status: "Official I4R-Psychological Science collaboration; meta-paper in preparation",
+    status: "I4R Discussion Paper No. 326",
     year: "2026",
     authors: "With Abel Brodeur, Ghina Abdul Baki, Luna Fazio, and collaborators",
     venue: "I4R Discussion Paper Series",
@@ -637,6 +639,7 @@ window.JPA_RESEARCH = [
     themes: ["Research credibility", "Psychological science", "Preregistration"],
     methods: ["Computational reproducibility", "Preregistration audit", "Multi-team project"],
     summary: "An I4R collaboration with Psychological Science used 67 teams to examine the computational reproducibility of 64 articles.",
+    detailSummary: "Sixty-seven independent teams audited 64 Psychological Science articles. They checked whether data and code were available, whether analyses followed their preregistrations, and whether main numerical results could be reproduced.",
     insight: "The project separates access to raw and final-analysis data from the broader question of whether published findings can be computationally reproduced.",
     visual: { type: "teams", accent: "#725f93", label: "67 teams", metric: "Psych science" },
     links: [
@@ -659,6 +662,7 @@ window.JPA_RESEARCH = [
     themes: ["Health economics", "Palliative care", "Colombia"],
     methods: ["Administrative claims", "Risk-set matching", "Prediction"],
     summary: "Earlier specialist access is associated with lower recorded consultation and procedure costs than delayed access in Colombian health claims.",
+    detailSummary: "In Colombian health claims for 136,113 patients, recorded service values rose 28.6% after first specialist contact in a before-and-after comparison. Matching early patients to similar patients referred later reverses that pattern: earlier access is associated with about 25% lower recorded consultation and procedure values. Ranking patients by prior spending captures most of the targeting value of a more complex model.",
     insight: "A simple prior-spending rule captures much of the targeting value of a more complex machine-learning approach.",
     brief: "Using Colombia's national health claims and risk-set matching, this paper studies how the timing of pain-and-palliative-care access relates to subsequent spending. Earlier specialist access is associated with lower recorded consultation and procedure values, while a simple prior-spending rule captures most of the value of more complex targeting.",
     visual: { type: "audit", accent: "#a56a3d", label: "Earlier access", metric: "Health claims" },
@@ -739,6 +743,7 @@ window.JPA_RESEARCH = [
     "Route comparisons"
   ],
   "summary": "Links Afghan household migration histories to local and route-level violence to study when conflict prevents people from leaving.",
+  "detailSummary": "The study links Afghan household migration histories to geocoded conflict near homes and along exit routes. It finds fewer departures when violence increases in either location, a pattern consistent with conflict preventing people from leaving.",
   "insight": "The draft finds fewer departures when violence rises near home or along exit routes, consistent with involuntary immobility.",
   "visual": {
     "type": "migration",
@@ -774,6 +779,7 @@ window.JPA_RESEARCH = [
     "Composition decomposition"
   ],
   "summary": "Studies candidate entry and electoral selection in U.S. gubernatorial primaries and general elections, with comparisons to House and Senate races.",
+  "detailSummary": "Using candidate-level data on U.S. gubernatorial primaries and general elections, with comparisons to House and Senate races, the paper separates changes in who runs from changes in voter preferences. It links more extreme nominees to the candidate pool even as primary voters increasingly favor more moderate candidates.",
   "insight": "The draft links growing nominee extremity to changes in who runs, even as primary voters increasingly favor more moderate candidates.",
   "visual": {
     "type": "spectrum",
@@ -784,25 +790,6 @@ window.JPA_RESEARCH = [
   "links": [],
   "featured": false
 },
-  {
-    id: "garage-churches",
-    title: "Preaching Change: The Effect of Evangelical Churches on Crime in Colombian Cities",
-    shortTitle: "Garage Churches and Crime",
-    category: "wip",
-    sortRank: 85,
-    status: "Work in progress",
-    year: "2026",
-    authors: "With Thomas Lloyd and María Medellín Esguerra",
-    authorsFull: ["Juan P. Aparicio", "Thomas Lloyd", "María Medellín Esguerra"],
-    venue: "Project in progress",
-    themes: ["Crime", "Religion", "Colombia"],
-    methods: ["Geocoded data", "Spatial analysis", "Administrative records"],
-    summary: "Studies whether the expansion of evangelical churches changes crime in Colombian cities.",
-    insight: "Connects neighborhood-level religious organization to the local institutions that shape violence and crime.",
-    visual: { type: "network", accent: "#725a43", label: "Church entry", metric: "Cities" },
-    links: [],
-    featured: false
-  },
   {
     id: "internet-demand",
     title: "Demanda de internet: el sector mayorista de telecomunicaciones colombiano [Internet Demand: The Colombian Wholesale Telecommunications Sector]",

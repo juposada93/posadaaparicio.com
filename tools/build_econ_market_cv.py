@@ -33,11 +33,11 @@ TEXT_OUTPUT = OUTPUT_DIR / "Juan_Aparicio_Economics_Job_Market_CV.txt"
 WEBSITE_PDF_OUTPUT = ROOT / "assets" / "docs" / "Juan_Aparicio_Economics_Job_Market_CV.pdf"
 WEBSITE_TEXT_OUTPUT = ROOT / "assets" / "docs" / "Juan_Aparicio_Economics_Job_Market_CV.txt"
 
-INK = colors.HexColor("#20201d")
-MUTED = colors.HexColor("#55514b")
-ACCENT = colors.HexColor("#24594f")
-RULE = colors.HexColor("#cfc7ba")
-LINK = "#24546b"
+INK = colors.HexColor("#182f3e")
+MUTED = colors.HexColor("#505d64")
+ACCENT = colors.HexColor("#21575a")
+RULE = colors.HexColor("#b8c0c1")
+LINK = "#21575a"
 SANS = "CVHelvetica"
 SANS_BOLD = "CVHelvetica-Bold"
 SANS_ITALIC = "CVHelvetica-Oblique"
@@ -123,9 +123,9 @@ def build_styles():
             name="CVName",
             parent=styles["Title"],
             fontName=SERIF_BOLD,
-            fontSize=24,
-            leading=27,
-            alignment=TA_CENTER,
+            fontSize=30,
+            leading=33,
+            alignment=TA_LEFT,
             textColor=INK,
             spaceAfter=4,
         )
@@ -137,7 +137,7 @@ def build_styles():
             fontName=SANS,
             fontSize=10,
             leading=12.2,
-            alignment=TA_CENTER,
+            alignment=TA_LEFT,
             textColor=MUTED,
             spaceAfter=1,
         )
@@ -147,11 +147,11 @@ def build_styles():
             name="CVSection",
             parent=styles["Heading2"],
             fontName=SANS_BOLD,
-            fontSize=11.2,
-            leading=13.2,
+            fontSize=10.3,
+            leading=12.7,
             textColor=ACCENT,
-            spaceBefore=4,
-            spaceAfter=2,
+            spaceBefore=8,
+            spaceAfter=3,
             keepWithNext=True,
         )
     )
@@ -201,8 +201,8 @@ def build_styles():
             name="CVEntryTitle",
             parent=styles["CVBody"],
             fontName=SANS_BOLD,
-            fontSize=9.8,
-            leading=11.0,
+            fontSize=10,
+            leading=12.2,
             spaceBefore=3,
             spaceAfter=1.3,
             keepWithNext=True,
@@ -215,7 +215,7 @@ def build_styles():
             fontName=SANS_ITALIC,
             fontSize=9.4,
             textColor=MUTED,
-            leading=10.4,
+            leading=11.4,
             spaceBefore=2,
             spaceAfter=3.5,
         )
@@ -224,8 +224,8 @@ def build_styles():
         ParagraphStyle(
             name="CVAbstract",
             parent=styles["CVBody"],
-            leftIndent=9,
-            rightIndent=7,
+            leftIndent=0,
+            rightIndent=0,
             borderColor=RULE,
             borderWidth=0,
             borderPadding=0,
@@ -272,7 +272,7 @@ def section_components(title: str, styles) -> list:
             thickness=0.55,
             color=RULE,
             spaceBefore=0,
-            spaceAfter=2,
+            spaceAfter=4,
         ),
     ]
 
@@ -296,7 +296,7 @@ def dated_table(items: list[dict], styles, label_key: str, institution_key: str 
             first_line += f"<br/>{escape(details)}"
         right = Paragraph(first_line, styles["CVBodyTight"])
         rows.append([left, right])
-    table = Table(rows, colWidths=[1.35 * inch, 5.7 * inch], hAlign="LEFT")
+    table = Table(rows, colWidths=[1.12 * inch, 5.93 * inch], hAlign="LEFT")
     table.setStyle(
         TableStyle(
             [
@@ -304,8 +304,8 @@ def dated_table(items: list[dict], styles, label_key: str, institution_key: str 
                 ("LEFTPADDING", (0, 0), (-1, -1), 0),
                 ("RIGHTPADDING", (0, 0), (0, -1), 8),
                 ("RIGHTPADDING", (1, 0), (1, -1), 0),
-                ("TOPPADDING", (0, 0), (-1, -1), 0),
-                ("BOTTOMPADDING", (0, 0), (-1, -1), 1.5),
+                ("TOPPADDING", (0, 0), (-1, -1), 1.5),
+                ("BOTTOMPADDING", (0, 0), (-1, -1), 2.5),
             ]
         )
     )
@@ -394,8 +394,8 @@ def draw_page(canvas, doc, data) -> None:
         canvas.setLineWidth(0.45)
         canvas.line(0.62 * inch, height - 0.43 * inch, width - 0.62 * inch, height - 0.43 * inch)
 
-    canvas.setStrokeColor(RULE)
-    canvas.setLineWidth(0.4)
+    canvas.setStrokeColor(ACCENT)
+    canvas.setLineWidth(0.55)
     canvas.line(0.62 * inch, 0.43 * inch, width - 0.62 * inch, 0.43 * inch)
     canvas.setFont(SANS, 8.4)
     canvas.setFillColor(MUTED)
@@ -411,11 +411,11 @@ def build_pdf(data: dict) -> None:
     contact = data["contact"]
     story.append(Paragraph(escape(data["name"]), styles["CVName"]))
     contact_line_1 = " &nbsp;&bull;&nbsp; ".join(
-        [
+        item for item in [
             linked(contact["email"], f"mailto:{contact['email']}") ,
-            escape(contact["phone"]),
-            escape(contact["location"]),
-        ]
+            escape(contact.get("phone", "")),
+            escape(contact.get("location", "")),
+        ] if item
     )
     contact_line_2 = " &nbsp;&bull;&nbsp; ".join(
         [
@@ -428,8 +428,13 @@ def build_pdf(data: dict) -> None:
     story.append(Paragraph(contact_line_2, styles["CVContact"]))
     story.append(Spacer(1, 2))
 
-    section_heading(story, "Academic Appointments", styles)
-    story.append(dated_table(data["academic_appointments"], styles, "title"))
+    story.append(Paragraph(escape(data["profile"]), styles["CVBody"]))
+
+    section_heading(story, "Experience", styles)
+    story.append(dated_table(data["experience"], styles, "title"))
+
+    section_heading(story, "Additional Professional Activities", styles)
+    story.append(dated_table(data["additional_professional_activities"], styles, "title"))
 
     section_heading(story, "Education", styles)
     story.append(dated_table(data["education"], styles, "degree"))
@@ -449,24 +454,7 @@ def build_pdf(data: dict) -> None:
         )
     )
 
-    references_block = section_components("References", styles) + [reference_table(data["references"], styles)]
-    story.append(CondPageBreak(1.65 * inch))
-    story.append(KeepTogether(references_block))
-
-    jmp = data["job_market_paper"]
-    jmp_title = linked(jmp["title"], jmp["url"], bold=True)
-    jmp_block = section_components("Job Market Paper", styles) + [
-        Paragraph(jmp_title, styles["CVEntryTitle"]),
-        Paragraph(
-            f"{escape(jmp['coauthors'])}. <i>{escape(jmp['status'])}</i>.",
-            styles["CVMeta"],
-        ),
-        Paragraph(f"<b>Abstract.</b> {escape(jmp['abstract'])}", styles["CVAbstract"]),
-    ]
-    story.append(CondPageBreak(2.75 * inch))
-    story.append(KeepTogether(jmp_block))
-
-    section_heading(story, "Publications", styles, minimum_space=2.0 * inch)
+    section_heading(story, "Publications", styles, minimum_space=1.05 * inch)
     for item in data["publications"]:
         story.append(research_entry(item, styles, include_summary=False))
     report = data["policy_report"]
@@ -486,13 +474,6 @@ def build_pdf(data: dict) -> None:
     for item in data["working_papers"]:
         story.append(research_entry(item, styles, include_summary=item.get("show_summary_on_cv", True)))
 
-    work_in_progress_block = [Paragraph("Work in progress", styles["CVSubsection"])]
-    work_in_progress_block.extend(
-        Paragraph(f"- {escape(item)}", styles["CVBullet"])
-        for item in data["work_in_progress"]
-    )
-    story.append(KeepTogether(work_in_progress_block))
-
     grants_block = section_components("Grants and Awards", styles) + [
         dated_table(data["grants_and_awards"], styles, "title", institution_key="unused")
     ]
@@ -509,9 +490,6 @@ def build_pdf(data: dict) -> None:
     section_heading(story, "Teaching Experience", styles)
     story.append(dated_table(data["teaching"], styles, "course"))
 
-    section_heading(story, "Other Professional Experience", styles)
-    story.append(dated_table(data["professional_experience"], styles, "title"))
-
     section_heading(story, "Service and Supervision", styles)
     for item in data["service"]:
         story.append(Paragraph(f"- {escape(item)}", styles["CVBullet"]))
@@ -526,6 +504,11 @@ def build_pdf(data: dict) -> None:
             )
         )
 
+    if data.get("references"):
+        references_block = section_components("References", styles) + [reference_table(data["references"], styles)]
+        story.append(CondPageBreak(1.45 * inch))
+        story.append(KeepTogether(references_block))
+
     OUTPUT_DIR.mkdir(parents=True, exist_ok=True)
     doc = SimpleDocTemplate(
         str(PDF_OUTPUT),
@@ -536,7 +519,7 @@ def build_pdf(data: dict) -> None:
         bottomMargin=0.56 * inch,
         title=f"{data['name']} - {data['document_title']}",
         author=data["name"],
-        subject="Academic economics job market curriculum vitae",
+        subject="Curriculum vitae of an applied microeconomist",
         invariant=1,
         initialFontName=SANS,
         initialFontSize=10,
@@ -544,7 +527,7 @@ def build_pdf(data: dict) -> None:
         lang="en-US",
         keywords=[
             "Juan P. Aparicio",
-            "economics job market",
+            "curriculum vitae",
             "applied microeconomics",
             "political economy",
             "development economics",
@@ -566,7 +549,8 @@ def build_text(data: dict) -> None:
         data["name"],
         data["document_title"],
         f"Updated {data['updated']}",
-        f"{data['contact']['location']} | {data['contact']['phone']} | {data['contact']['email']}",
+        " | ".join(data["contact"][key] for key in ("location", "phone", "email") if data["contact"].get(key)),
+        data["profile"],
         f"{data['contact']['website']} | {data['contact']['scholar']} | {data['contact']['orcid']}",
         "",
     ]
@@ -585,8 +569,10 @@ def build_text(data: dict) -> None:
                 lines.append(item["details"])
         lines.append("")
 
-    heading("Academic Appointments")
-    dated(data["academic_appointments"], "title")
+    heading("Experience")
+    dated(data["experience"], "title")
+    heading("Additional Professional Activities")
+    dated(data["additional_professional_activities"], "title")
     heading("Education")
     dated(data["education"], "degree")
     heading("Research and Teaching Interests")
@@ -594,29 +580,6 @@ def build_text(data: dict) -> None:
         [
             f"Research interests: {data['fields']['research_interests']}",
             f"Teaching interests: {data['fields']['teaching_interests']}",
-            "",
-        ]
-    )
-    heading("References")
-    for ref in data["references"]:
-        lines.extend(
-            [
-                ref["name"],
-                ref["title"],
-                ref["institution"],
-                ref["email"],
-                "",
-            ]
-        )
-    heading("Job Market Paper")
-    jmp = data["job_market_paper"]
-    lines.extend(
-        [
-            jmp["title"],
-            jmp["coauthors"],
-            jmp["status"],
-            jmp["url"],
-            f"Abstract: {jmp['abstract']}",
             "",
         ]
     )
@@ -641,15 +604,12 @@ def build_text(data: dict) -> None:
     heading("Working Papers")
     for item in data["working_papers"]:
         lines.append(item["title"])
-        lines.append(f"{item.get('authors', '')}. {item.get('status', '')}.")
+        lines.append(f"{item.get('authors', item.get('coauthors', ''))}. {item.get('status', '')}.")
         if item.get("summary") and item.get("show_summary_on_cv", True):
             lines.append(item["summary"])
         if item.get("url"):
             lines.append(item["url"])
         lines.append("")
-    lines.append("Work in progress:")
-    lines.extend(f"- {item}" for item in data["work_in_progress"])
-    lines.append("")
     heading("Grants and Awards")
     dated(data["grants_and_awards"], "title")
     heading("Selected Presentations")
@@ -657,8 +617,6 @@ def build_text(data: dict) -> None:
     lines.append("")
     heading("Teaching Experience")
     dated(data["teaching"], "course")
-    heading("Other Professional Experience")
-    dated(data["professional_experience"], "title")
     heading("Service and Supervision")
     lines.extend(f"- {item}" for item in data["service"])
     lines.append("")
@@ -671,6 +629,18 @@ def build_text(data: dict) -> None:
                 "",
             ]
         )
+    if data.get("references"):
+        heading("References")
+        for ref in data["references"]:
+            lines.extend(
+                [
+                    ref["name"],
+                    ref["title"],
+                    ref["institution"],
+                    ref["email"],
+                    "",
+                ]
+            )
     OUTPUT_DIR.mkdir(parents=True, exist_ok=True)
     TEXT_OUTPUT.write_text("\n".join(lines).strip() + "\n", encoding="utf-8")
     WEBSITE_TEXT_OUTPUT.parent.mkdir(parents=True, exist_ok=True)
