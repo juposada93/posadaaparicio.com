@@ -241,7 +241,7 @@ function staticVisual(item) {
   return visuals[item.visual?.type] || visuals.audit;
 }
 
-function paperCard(item, compact = false) {
+function paperCard(item, compact = false, heading = 'h3') {
   const title = escapeHtml(item.title);
   const dateMarkup = ["working", "accepted"].includes(item.category)
     ? ""
@@ -264,7 +264,7 @@ function paperCard(item, compact = false) {
                 <span>${escapeHtml(categoryLabel(item.category))}</span>
                 ${dateMarkup}
               </div>
-              <h3><a class="paper-title-link" href="${escapeHtml(pagePath(item))}">${title}</a></h3>
+              <${heading}><a class="paper-title-link" href="${escapeHtml(pagePath(item))}">${title}</a></${heading}>
               ${badgeMarkup}
               <p class="paper-authors">${escapeHtml(item.authors)}</p>
               ${venueMarkup}
@@ -640,7 +640,22 @@ const featuredItems = items
   .sort((a, b) => (b.sortRank || 0) - (a.sortRank || 0))
   .slice(0, 4);
 replaceGeneratedBlock("index.html", "featured-research", featuredItems.map((item) => paperCard(item, true)).join("\n"));
-replaceGeneratedBlock("research.html", "all-research", items.map((item) => paperCard(item, false)).join("\n"));
+const researchGroups = [
+  ["published", "Publications"],
+  ["accepted", "Accepted papers"],
+  ["working", "Working papers"],
+  ["books", "Books and reports"],
+  ["wip", "Work in progress"],
+];
+const groupedCards = researchGroups.map(([category, title]) => {
+  const cards = items.filter((item) => item.category === category);
+  if (!cards.length) return "";
+  return `<section class="research-group" data-research-group="${category}" aria-labelledby="research-${category}">
+            <h3 class="research-group-title" id="research-${category}">${escapeHtml(title)}</h3>
+            ${cards.map((item) => paperCard(item, false, "h4")).join("\n")}
+          </section>`;
+}).join("\n");
+replaceGeneratedBlock("research.html", "all-research", groupedCards);
 replaceResearchJsonLd(items);
 writePaperPages(items);
 writeSitemap(items);

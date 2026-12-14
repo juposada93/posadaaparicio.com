@@ -271,6 +271,10 @@ function setupFilters() {
     button.classList.add("is-active");
     button.setAttribute("aria-pressed", "true");
 
+    grid.querySelectorAll("[data-research-group]").forEach((group) => {
+      group.hidden = filter !== "all" && group.dataset.researchGroup !== filter;
+    });
+
     let visibleCount = 0;
     grid.querySelectorAll(".paper-card").forEach((card) => {
       const isVisible = filter === "all" || card.dataset.category === filter;
